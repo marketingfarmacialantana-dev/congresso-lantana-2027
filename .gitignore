@@ -1,0 +1,11 @@
+# Imagens sem uso na página
+assets/img/mascote.webp
+assets/img/mc-auditorio.webp
+assets/img/mc-circulacao.webp
+assets/img/stand-2.webp
+assets/img/stand-florien.webp
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
