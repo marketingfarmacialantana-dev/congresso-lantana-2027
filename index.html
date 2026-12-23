@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>IX Congresso Lantana 2027</title>
-<meta name="claude:search" content="Landing page do IX Congresso de Saúde Funcional Integrativa Lantana, em 25 e 26 de junho de 2027 no Minascentro, Belo Horizonte. Tem contagem regressiva, atalhos, espaço para 12 palestrantes, programação por dia, ingressos Essencial e Prime, local com rotas, galeria, expositores e perguntas frequentes. Visual escuro azul-petróleo com turquesa, hélice animada e botões animados. Site de evento, página de inscrição de congresso.">
-<meta name="description" content="IX Congresso de Saúde Funcional Integrativa Lantana · 25 e 26 de junho de 2027 · Minascentro, Belo Horizonte.">
+<meta name="claude:search" content="Landing page do IX Congresso de Saúde Funcional Integrativa Lantana, em 23 e 24 de julho de 2027 no Minascentro, Belo Horizonte. Tem logo animado em camadas 3D, contagem regressiva, personagem guia, espaço para 12 palestrantes, programação, edições anteriores com fotos, ingressos Essencial e Prime, local com rotas e perguntas frequentes. Visual escuro azul-petróleo com turquesa e dourado. Site de evento, página de inscrição de congresso.">
+<meta name="description" content="IX Congresso de Saúde Funcional Integrativa Lantana · 23 e 24 de julho de 2027 · Minascentro, Belo Horizonte.">
 <style>
 @font-face{font-family:Conso;src:url(assets/fonts/Conso-Light.ttf) format("truetype");font-weight:300;font-display:swap}
 @font-face{font-family:Conso;src:url(assets/fonts/Conso-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
@@ -18,11 +18,12 @@
 :root{
   color-scheme:dark;
   --deep:#061a1e;--petrol:#0a2b30;--petrol2:#10383e;--ink:#17282b;
-  --teal:#00b9b9;--teal2:#008a8a;--mist:#d7e0e1;--cream:#fbf5e9;--gold:#c99a4a;--slate:#5a6b6e;
+  --teal:#00b9b9;--teal2:#008a8a;--mist:#d7e0e1;--cream:#fbf5e9;--gold:#c99a4a;
   --line:rgba(215,224,225,.14);
   --serif:Conso,"Cormorant Garamond",Georgia,serif;
   --sans:Sora,"Segoe UI",system-ui,sans-serif;
   --ease:cubic-bezier(.2,.8,.2,1);
+  --spring:cubic-bezier(.34,1.56,.64,1);
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -30,24 +31,27 @@ body{margin:0;background:var(--deep);color:var(--mist);font:16px/1.6 var(--sans)
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;margin:0;color:#fff;letter-spacing:-.01em}
-h2{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(34px,5vw,56px)}
 h3{font-size:24px;font-weight:400}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
 section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .kick{font-size:14px;font-weight:400;color:var(--teal);margin-bottom:16px;display:flex;align-items:center;gap:10px}
 .kick::before{content:"";width:28px;height:1px;background:currentColor}
-.lead{font-size:17px;max-width:62ch;color:#b9c8ca;margin-top:18px}
+.lead{font-size:17px;max-width:60ch;color:#b9c8ca;margin-top:18px}
 .light{background:var(--cream);color:#2b3b3e}
 .light h2,.light h3{color:var(--ink)}
 .light .lead{color:#4f6164}
 .light .kick{color:var(--teal2)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+em.hl{font-style:italic;color:var(--teal)}
+.light em.hl{color:var(--teal2)}
 
 /* ---------- botões ---------- */
 .btn{--b:var(--teal);position:relative;display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;border:0;font:600 15px var(--sans);text-decoration:none;cursor:pointer;color:#03262a;background:var(--b);overflow:hidden;isolation:isolate;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .btn::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);z-index:-1}
-.btn:hover::before{animation:shine .9s var(--ease)}
+.btn:hover::before,.btn.auto::before{animation:shine .9s var(--ease)}
+.btn.auto::before{animation:shine 1.1s var(--ease) 1.5s infinite;animation-duration:3.6s}
 .btn:hover{box-shadow:0 14px 40px -12px rgba(0,185,185,.7)}
 .btn .ar{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(3,38,42,.12);transition:transform .35s var(--ease)}
 .btn:hover .ar{transform:translateX(4px) rotate(-45deg)}
@@ -56,41 +60,63 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--teal),0 10px 30px -14px rgba(0,185,185,.8)}
 .btn.gold{--b:linear-gradient(120deg,#e2bd74,#c99a4a 55%,#f0d59b);color:#2a1d08}
 .btn.dark{--b:var(--ink);color:#fff}
+.btn.big{min-height:62px;padding:0 32px;font-size:16px}
 .btn.pulse::after{content:"";position:absolute;inset:-2px;border-radius:inherit;box-shadow:0 0 0 0 rgba(0,185,185,.6);animation:pulse 2.4s infinite;z-index:-2}
 .btn:focus-visible,.chip:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+.urg{display:flex;align-items:center;gap:8px;font-size:13px;color:#9fb3b6;margin-top:16px}
+.urg i{width:8px;height:8px;border-radius:50%;background:#3ee07f;box-shadow:0 0 0 0 rgba(62,224,127,.6);animation:dot 1.8s infinite}
+.light .urg{color:#5a6b6e}
 @keyframes shine{to{transform:translateX(120%)}}
 @keyframes pulse{70%{box-shadow:0 0 0 16px rgba(0,185,185,0)}100%{box-shadow:0 0 0 0 rgba(0,185,185,0)}}
 @keyframes rip{to{transform:scale(4);opacity:0}}
+@keyframes dot{70%{box-shadow:0 0 0 9px rgba(62,224,127,0)}100%{box-shadow:0 0 0 0 rgba(62,224,127,0)}}
 
 /* ---------- nav ---------- */
 .bar{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,backdrop-filter .4s,box-shadow .4s}
-.bar.solid{background:rgba(6,26,30,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.bar.solid{background:rgba(6,26,30,.84);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
 .bar .wrap{display:flex;align-items:center;gap:24px;height:76px}
 .bar .logo img{height:42px;width:auto}
-.bar nav{display:flex;gap:4px;margin-left:auto}
-.bar nav a{position:relative;padding:10px 12px;font-size:14px;text-decoration:none;color:#c9d6d8;transition:color .3s}
-.bar nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.bar nav{display:flex;gap:2px;margin-left:auto}
+.bar nav a{position:relative;padding:10px 11px;font-size:14px;text-decoration:none;color:#c9d6d8;transition:color .3s}
+.bar nav a::after{content:"";position:absolute;left:11px;right:11px;bottom:4px;height:1px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
 .bar nav a:hover,.bar nav a.on{color:#fff}
 .bar nav a:hover::after,.bar nav a.on::after{transform:scaleX(1)}
 .bar .btn{min-height:44px;padding:0 20px;font-size:14px}
 .prog{position:absolute;left:0;bottom:0;height:2px;width:100%;background:linear-gradient(90deg,var(--teal),var(--gold));transform-origin:left;transform:scaleX(0)}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:#fff;cursor:pointer}
-@media(max-width:1020px){.bar nav{display:none}.burger{display:grid;place-items:center}.bar .btn{display:none}
+@media(max-width:1080px){.bar nav{display:none}.burger{display:grid;place-items:center}.bar .btn{display:none}
   .bar nav.open{display:flex;position:fixed;inset:76px 0 auto;flex-direction:column;background:rgba(6,26,30,.97);padding:12px 20px 24px;border-bottom:1px solid var(--line)}
   .bar nav.open a{font-size:18px;padding:14px 4px}}
 
+/* ---------- logo IX em camadas ---------- */
+.ix{position:relative;aspect-ratio:841/492;width:100%}
+.ix .mk{position:absolute;left:0;top:0;width:27.59%;height:100%;transform-style:preserve-3d}
+.ix .mk img{position:absolute;inset:0;width:100%;height:100%}
+.ix .tx{position:absolute;left:28.54%;top:0;width:71.46%;height:100%}
+.ix .shine{position:absolute;inset:0;width:27.59%;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);background-size:300% 100%;mix-blend-mode:overlay;-webkit-mask:url(assets/img/ix-teal.png) center/100% 100%,url(assets/img/ix-white.png) center/100% 100%,url(assets/img/ix-i.png) center/100% 100%;mask:url(assets/img/ix-teal.png) center/100% 100%,url(assets/img/ix-white.png) center/100% 100%,url(assets/img/ix-i.png) center/100% 100%;animation:lshine 5s 3s infinite}
+.ix.play .l-gray{animation:lgray 1.4s var(--ease) both}
+.ix.play .l-teal{animation:lteal 1.1s var(--spring) .45s both}
+.ix.play .l-white{animation:lwhite 1.1s var(--spring) .7s both}
+.ix.play .l-i{animation:li .9s var(--spring) 1s both}
+.ix.play .tx{animation:ltx 1.2s var(--ease) 1.25s both}
+@keyframes lgray{from{clip-path:inset(50% 0 50% 0);opacity:0}to{clip-path:inset(0);opacity:1}}
+@keyframes lteal{from{transform:perspective(600px) rotateY(95deg) translateX(-30%);opacity:0}to{transform:none;opacity:1}}
+@keyframes lwhite{from{transform:perspective(600px) rotateY(-95deg) translateX(30%);opacity:0}to{transform:none;opacity:1}}
+@keyframes li{from{transform:translateY(-70%);opacity:0}to{transform:none;opacity:1}}
+@keyframes ltx{from{clip-path:inset(0 100% 0 0);opacity:.2}to{clip-path:inset(0);opacity:1}}
+@keyframes lshine{0%{background-position:100% 0}35%,100%{background-position:0 0}}
+
 /* ---------- hero ---------- */
-.hero{min-height:100svh;display:grid;align-items:center;padding:120px 0 80px;overflow:hidden;isolation:isolate}
+.hero{min-height:100svh;display:grid;align-items:center;padding:110px 0 120px;overflow:hidden;isolation:isolate}
 .hero .bg{position:absolute;inset:-6%;background:url(assets/img/hero-auditorio.webp) center/cover;z-index:-3;transform:scale(1.06);animation:kb 24s ease-in-out infinite alternate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(80% 70% at 75% 40%,rgba(0,138,138,.28),transparent 60%),linear-gradient(90deg,rgba(6,26,30,.96) 0%,rgba(6,26,30,.86) 45%,rgba(6,26,30,.55) 100%),linear-gradient(0deg,var(--deep),transparent 35%)}
 #helix{position:absolute;right:-4%;top:0;height:100%;width:56%;z-index:-1;opacity:.9}
 @keyframes kb{to{transform:scale(1.14) translate(-1.5%,1%)}}
 .hero .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:56px;align-items:center}
-.hero .mark{width:min(380px,80%);margin-bottom:34px}
-.hero h1{font-size:clamp(40px,6.2vw,76px)}
-.hero h1 em{font-style:italic;color:var(--teal)}
-.meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 34px}
+.hero .ix{width:min(400px,84%);margin-bottom:34px}
+.hero h1{font-size:clamp(40px,6vw,74px)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 30px}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font-size:14px;background:rgba(255,255,255,.06);border:1px solid var(--line);backdrop-filter:blur(6px)}
 .pill svg{width:16px;height:16px;color:var(--teal)}
 .ctas{display:flex;flex-wrap:wrap;gap:14px}
@@ -104,42 +130,59 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 @keyframes roll{from{transform:translateY(-100%);opacity:0}}
 .count .where{display:flex;gap:14px;align-items:center;margin-top:20px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
 .count .where img{width:64px;height:64px;border-radius:14px;object-fit:cover}
-.scrolly{position:absolute;left:50%;bottom:24px;translate:-50% 0;display:grid;justify-items:center;gap:8px;font-size:12px;color:#9fb3b6;text-decoration:none}
-.scrolly span{width:22px;height:36px;border:1px solid rgba(255,255,255,.35);border-radius:12px;position:relative}
-.scrolly span::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;border-radius:2px;background:var(--teal);translate:-50% 0;animation:wheel 1.8s infinite}
-@keyframes wheel{to{transform:translateY(12px);opacity:0}}
-@media(max-width:900px){.hero .grid{grid-template-columns:1fr}#helix{width:100%;opacity:.35}.scrolly{display:none}}
+@media(max-width:900px){.hero .grid{grid-template-columns:1fr}#helix{width:100%;opacity:.35}}
 
 /* ---------- atalhos ---------- */
-.paths{margin-top:-56px;position:relative;z-index:2;padding:0}
+.paths{margin-top:-90px;position:relative;z-index:2;padding:0}
 .paths .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .path{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;min-height:150px;border-radius:20px;text-decoration:none;background:var(--petrol);border:1px solid var(--line);overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
 .path::before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(0,185,185,.22),transparent 60%);opacity:0;transition:opacity .4s}
 .path:hover{transform:translateY(-6px);border-color:rgba(0,185,185,.5)}
 .path:hover::before{opacity:1}
-.path svg{width:30px;height:30px;color:var(--teal)}
+.path svg{width:30px;height:30px;color:var(--teal);transition:transform .5s var(--spring)}
+.path:hover svg{transform:scale(1.15) rotate(-6deg)}
 .path b{font:400 21px/1.15 var(--serif);color:#fff}
 .path small{font-size:13px;color:#9fb3b6;margin-top:auto;display:flex;justify-content:space-between;align-items:center}
 .path small i{font-style:normal;transition:transform .4s var(--ease)}
 .path:hover small i{transform:translateX(6px)}
-@media(max-width:860px){.paths .row{grid-template-columns:repeat(2,minmax(0,1fr))}.paths{margin-top:-30px}}
+@media(max-width:860px){.paths .row{grid-template-columns:repeat(2,minmax(0,1fr))}.paths{margin-top:-60px}}
 
-/* ---------- sobre + números ---------- */
+/* ---------- faixa corrida ---------- */
+.ticker{overflow:hidden;padding:18px 0;margin-top:clamp(56px,8vw,90px);border-block:1px solid var(--line);background:var(--deep)}
+.ticker .in{display:flex;gap:40px;width:max-content;animation:marq 38s linear infinite;white-space:nowrap}
+.ticker a{font:300 clamp(22px,3vw,34px)/1 var(--serif);color:#fff;text-decoration:none;display:flex;align-items:center;gap:40px}
+.ticker a:hover{color:var(--teal)}
+.ticker a::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--teal);box-shadow:20px 0 0 var(--gold)}
+.ticker.gold{background:linear-gradient(120deg,#e2bd74,#c99a4a 55%,#f0d59b);border:0;margin:0}
+.ticker.gold .in{animation-direction:reverse}
+.ticker.gold a{color:#2a1d08}
+.ticker.gold a::after{background:#2a1d08;box-shadow:20px 0 0 #fff}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- o congresso ---------- */
 .about .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
-.video{position:relative;aspect-ratio:16/10;border-radius:24px;overflow:hidden;cursor:pointer;border:0;padding:0;width:100%;background:#000;box-shadow:0 40px 80px -40px rgba(10,43,48,.6)}
-.video img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s}
-.video:hover img{transform:scale(1.05);filter:brightness(.8)}
-.video .play{position:absolute;inset:0;display:grid;place-items:center}
-.video .play span{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.92);color:var(--petrol);box-shadow:0 0 0 0 rgba(255,255,255,.5);animation:pulse2 2.2s infinite;transition:transform .4s var(--ease)}
-.video:hover .play span{transform:scale(1.1)}
-.video .cap{position:absolute;left:20px;bottom:18px;color:#fff;font-size:14px;text-align:left}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@keyframes pulse2{70%{box-shadow:0 0 0 22px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(56px,8vw,96px);border-top:1px solid rgba(23,40,43,.15)}
-.num{padding:28px 20px 0 0}
-.num b{display:block;font:300 clamp(40px,5vw,64px)/1 var(--serif);color:var(--teal2)}
-.num span{font-size:14px;color:#4f6164}
-@media(max-width:860px){.about .grid{grid-template-columns:1fr}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pillars{display:grid;gap:12px;margin-top:32px}
+.pillar{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;padding:18px 20px;border-radius:18px;background:#fff;border:1px solid rgba(23,40,43,.08);transition:transform .45s var(--ease),box-shadow .45s}
+.pillar:hover{transform:translateX(8px);box-shadow:0 18px 40px -26px rgba(10,43,48,.5)}
+.pillar span{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--petrol);color:var(--teal)}
+.pillar svg{width:26px;height:26px}
+.pillar b{display:block;font:400 21px/1.2 var(--serif);color:var(--ink)}
+.pillar p{font-size:14px;color:#5a6b6e}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.who span{font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid rgba(23,40,43,.16);color:#2b3b3e}
+.lab{position:relative;aspect-ratio:1;border-radius:32px;background:radial-gradient(60% 60% at 50% 45%,#12434a,var(--petrol) 60%,var(--deep));overflow:hidden;perspective:1100px;box-shadow:0 50px 90px -50px rgba(10,43,48,.8)}
+.lab::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent 30%,rgba(0,0,0,.35)),repeating-radial-gradient(circle at 50% 50%,rgba(0,185,185,.08) 0 1px,transparent 1px 46px)}
+.lab .stack{position:absolute;left:50%;top:50%;width:30%;aspect-ratio:232/492;translate:-50% -50%;transform-style:preserve-3d;transition:transform .2s linear}
+.lab .stack img{position:absolute;inset:0;width:100%;height:100%;transition:transform .2s linear;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.orbit{position:absolute;inset:0;animation:spinO 40s linear infinite}
+.orbit span{position:absolute;left:50%;top:50%;padding:10px 16px;border-radius:999px;background:rgba(6,26,30,.75);border:1px solid rgba(0,185,185,.35);backdrop-filter:blur(8px);color:#fff;font-size:14px;white-space:nowrap;transform:rotate(var(--r)) translateX(min(37cqw,210px)) rotate(calc(-1 * var(--r)));animation:spinI 40s linear infinite}
+.orbit span b{color:var(--teal);font:400 20px/1 var(--serif);margin-right:6px}
+.lab{container-type:inline-size}
+@keyframes spinO{to{rotate:360deg}}
+@keyframes spinI{to{rotate:-360deg}}
+.lab .hint{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:12px;color:#9fb3b6}
+@media(max-width:860px){.about .grid{grid-template-columns:1fr}}
+@media(max-width:600px){.orbit span{font-size:12px;padding:7px 11px;transform:rotate(var(--r)) translateX(31cqw) rotate(calc(-1 * var(--r)))}.orbit span b{font-size:16px}.lab .hint{display:none}}
 
 /* ---------- palestrantes ---------- */
 .spk{background:radial-gradient(60% 50% at 50% 0%,rgba(0,138,138,.25),transparent 70%),var(--deep)}
@@ -147,7 +190,7 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .reveal-bar .track{width:160px;height:6px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}
 .reveal-bar .track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width 1.4s var(--ease)}
 .speakers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.card{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(170deg,var(--petrol2),var(--petrol) 60%,var(--deep));border:1px solid var(--line);transition:transform .5s var(--ease),border-color .5s,box-shadow .5s;transform-style:preserve-3d}
+.card{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(170deg,var(--petrol2),var(--petrol) 60%,var(--deep));border:1px solid var(--line);transition:transform .5s var(--ease),border-color .5s,box-shadow .5s}
 .card:hover{border-color:rgba(0,185,185,.55);box-shadow:0 30px 60px -30px rgba(0,185,185,.45)}
 .card .ph{position:relative;aspect-ratio:4/4.4;overflow:hidden;display:grid;place-items:end center}
 .card .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2);transition:transform .8s var(--ease),filter .6s}
@@ -186,6 +229,45 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .slot .sk{background:linear-gradient(90deg,#eef1f1,#dfe7e8,#eef1f1);background-size:200% 100%;max-width:340px;height:12px;margin-top:8px}
 @media(max-width:640px){.slot{grid-template-columns:1fr;gap:6px}.slot .tag{justify-self:start}}
 
+/* ---------- edições anteriores ---------- */
+.eds{background:var(--petrol);overflow:hidden}
+.eds .roman{position:absolute;right:-2%;top:40px;font:300 clamp(160px,30vw,420px)/.8 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(0,185,185,.22);pointer-events:none;transition:opacity .5s}
+.years{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:40px}
+.years::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:var(--line)}
+.years .fill{position:absolute;left:0;top:26px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .8s var(--ease)}
+.years button{position:relative;background:none;border:0;cursor:pointer;color:#9fb3b6;text-align:left;padding:0 0 0 2px;display:grid;gap:12px;font:400 14px var(--sans);min-height:44px}
+.years button i{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:400 18px var(--serif);font-style:normal;background:var(--petrol);border:1px solid var(--line);color:#fff;transition:background .4s,border-color .4s,transform .5s var(--spring)}
+.years button[aria-selected=true]{color:#fff}
+.years button[aria-selected=true] i{background:var(--teal);border-color:var(--teal);color:#03262a;transform:scale(1.12)}
+.years button:hover i{border-color:var(--teal)}
+.ed{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ed h3{font-size:clamp(30px,4vw,46px);color:#fff}
+.ed .info p{margin-top:14px;color:#c4d2d4}
+.ed .info .tagl{display:inline-block;margin-top:18px;font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:#fff}
+.ph6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(80px,10vw,130px);gap:10px}
+.ph6 button{border:0;padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#000;opacity:0;transform:translateY(20px) scale(.96);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i)*80ms)}
+.ph6.in button{opacity:1;transform:none}
+.ph6 img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.ph6 button:hover img{transform:scale(1.07)}
+.ph6 button:nth-child(1){grid-column:span 4;grid-row:span 2}
+.ph6 button:nth-child(2){grid-column:span 2;grid-row:span 2}
+.ph6 button:nth-child(3),.ph6 button:nth-child(4),.ph6 button:nth-child(5){grid-column:span 2}
+.ph6 button:nth-child(6){display:none}
+.watch{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;margin-top:clamp(56px,7vw,90px)}
+.deps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.video{position:relative;border-radius:22px;overflow:hidden;cursor:pointer;border:0;padding:0;width:100%;background:#000;aspect-ratio:16/10}
+.deps .video{aspect-ratio:auto;min-height:150px}
+.video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s;filter:brightness(.75)}
+.video:hover img{transform:scale(1.05);filter:brightness(.6)}
+.video .play{position:absolute;inset:0;display:grid;place-items:center}
+.video .play span{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.92);color:var(--petrol);animation:pulse2 2.2s infinite;transition:transform .4s var(--ease)}
+.deps .video .play span{width:52px;height:52px}
+.video:hover .play span{transform:scale(1.1)}
+.video .cap{position:absolute;left:18px;bottom:16px;color:#fff;font-size:14px;text-align:left}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@keyframes pulse2{70%{box-shadow:0 0 0 22px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+@media(max-width:900px){.ed,.watch{grid-template-columns:1fr}.years button{font-size:12px}.years button i{width:48px;height:48px;font-size:16px}.years::before{top:23px}.years .fill{top:22px}}
+
 /* ---------- experiência ---------- */
 .exp .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .tile{position:relative;border-radius:22px;overflow:hidden;min-height:420px;display:flex;align-items:end;isolation:isolate}
@@ -198,13 +280,8 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .tile:hover p,.tile:focus-within p{max-height:120px;opacity:1;margin-top:10px}
 .tile .badge{position:absolute;top:18px;left:18px;font-size:12px;padding:6px 12px;border-radius:999px;background:rgba(201,154,74,.92);color:#2a1d08}
 @media(hover:none){.tile p{max-height:none;opacity:1;margin-top:10px}}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:56px;background:var(--line);border-radius:22px;overflow:hidden}
-.why div{background:var(--deep);padding:28px}
-.why b{display:block;font:400 21px/1.2 var(--serif);color:#fff;margin-bottom:8px}
-.why p{font-size:14px;color:#9fb3b6}
-.why svg{width:26px;height:26px;color:var(--teal);margin-bottom:16px}
-@media(max-width:1020px){.exp .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:340px}.why{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.why{grid-template-columns:1fr}.exp .grid{grid-template-columns:1fr}.tile{min-height:300px}}
+@media(max-width:1020px){.exp .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:340px}}
+@media(max-width:600px){.exp .grid{grid-template-columns:1fr}.tile{min-height:300px}}
 
 /* ---------- local ---------- */
 .venue{background:var(--petrol);overflow:hidden}
@@ -240,8 +317,8 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .t.prime .lbl{color:var(--gold)}
 .t h3{font-size:34px;margin:6px 0 4px}
 .t.prime h3{color:#fff}
-.t .who{font-size:14px;color:#5a6b6e}
-.t.prime .who{color:#9fb3b6}
+.t .who2{font-size:14px;color:#5a6b6e}
+.t.prime .who2{color:#9fb3b6}
 .price{margin:26px 0;padding:20px 0;border-block:1px solid rgba(23,40,43,.1)}
 .t.prime .price{border-color:var(--line)}
 .price b{font:300 46px/1 var(--serif);color:var(--ink)}
@@ -258,21 +335,6 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .student svg{flex:none;width:26px;height:26px;color:var(--teal2)}
 @media(max-width:760px){.tix{grid-template-columns:1fr}.t{padding:26px}}
 
-/* ---------- galeria + depoimentos ---------- */
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,520px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.rail>*{scroll-snap-align:start}
-.shot{border:0;padding:0;border-radius:22px;overflow:hidden;aspect-ratio:3/2;cursor:zoom-in;background:#000}
-.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-.shot:hover img{transform:scale(1.06)}
-.arrows{display:flex;gap:10px}
-.arrows button{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:none;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .3s,transform .3s var(--ease)}
-.arrows button:hover{background:var(--teal);color:#03262a;transform:scale(1.06)}
-.deps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px}
-.deps .video{aspect-ratio:9/12;border-radius:18px}
-.deps .video .play span{width:58px;height:58px}
-@media(max-width:860px){.deps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
 /* ---------- parceiros ---------- */
 .partners{background:#fff;color:var(--ink);padding:clamp(64px,8vw,96px) 0}
 .partners h2{color:var(--ink)}
@@ -281,13 +343,13 @@ section{position:relative;padding:clamp(72px,10vw,128px) 0}
 .marq:hover .in{animation-play-state:paused}
 .marq img{height:54px;width:auto;max-width:180px;object-fit:contain;filter:grayscale(1);opacity:.6;transition:filter .4s,opacity .4s}
 .marq img:hover{filter:none;opacity:1}
-@keyframes marq{to{transform:translateX(-50%)}}
 .sponsor{margin-top:56px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;padding:clamp(26px,4vw,44px);border-radius:28px;background:var(--petrol);color:#c4d2d4;overflow:hidden;position:relative}
 .sponsor h3{font-size:clamp(28px,3.4vw,40px);color:#fff}
 .sponsor p{margin-top:12px}
 .sponsor .cotas{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 .sponsor .cotas span{font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line)}
 .sponsor .act{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.sponsor small{overflow-wrap:anywhere}
 @media(max-width:800px){.sponsor{grid-template-columns:1fr}}
 
 /* ---------- faq ---------- */
@@ -299,32 +361,54 @@ summary i{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-
 summary i::before{content:"+";font:300 22px/1 var(--sans)}
 details[open] summary i{transform:rotate(45deg);background:var(--petrol);color:#fff;border-color:var(--petrol)}
 details .ans{padding:0 50px 24px 0;font-size:15px;color:#4f6164;animation:drop .45s var(--ease)}
-details .ans ul{margin:8px 0 0;padding-left:18px}
 @keyframes drop{from{opacity:0;transform:translateY(-8px)}}
 @media(max-width:860px){.faq .grid{grid-template-columns:1fr}}
 
 /* ---------- final ---------- */
-.final{text-align:center;overflow:hidden;isolation:isolate}
-.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 50% 100%,rgba(0,185,185,.3),transparent 70%)}
-.final h2{font-size:clamp(40px,6vw,72px);max-width:16ch;margin:0 auto}
-.final .lead{margin:18px auto 34px}
-.final .ctas{justify-content:center}
+.final{overflow:hidden;isolation:isolate}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 30% 100%,rgba(0,185,185,.3),transparent 70%)}
+.final .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:center}
+.final h2{font-size:clamp(40px,6vw,72px)}
+.final .lead{margin:18px 0 34px}
+.final .kbig{position:relative;justify-self:center;width:min(320px,80%);perspective:900px;transform:scaleX(-1)}
+.final .kbig img{width:100%;transform-origin:50% 100%}
+.final .kbig.in img{animation:jump 1.4s var(--spring) both}
+.final .kbig::after{content:"";position:absolute;left:15%;right:15%;bottom:-6px;height:22px;border-radius:50%;background:radial-gradient(rgba(0,185,185,.5),transparent 70%);filter:blur(4px)}
+@keyframes jump{0%{transform:translateY(60%) rotateY(-540deg) scale(.4);opacity:0}60%{transform:translateY(-8%) rotateY(0) scale(1.04);opacity:1}100%{transform:none}}
+@media(max-width:800px){.final .grid{grid-template-columns:1fr;text-align:center}.final .ctas{justify-content:center}.final .lead{margin-inline:auto}.final .urg{justify-content:center}}
 footer{background:#041315;padding:64px 0 110px;font-size:14px;color:#8ea3a6}
 footer .grid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}
+footer .grid>div{overflow-wrap:anywhere}
 footer b{display:block;color:#fff;font-weight:400;margin-bottom:10px}
 footer a{text-decoration:none}
 footer a:hover{color:var(--teal)}
 footer .logos{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
 footer .logos img{height:48px;width:auto}
 footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px}
-footer .grid>div{overflow-wrap:anywhere}
 @media(max-width:860px){footer .grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){footer .grid{grid-template-columns:1fr}}
+
+/* ---------- Dra. Kamy guia ---------- */
+.kamy{position:fixed;left:18px;bottom:0;z-index:41;display:flex;align-items:flex-end;gap:6px;pointer-events:none;transform:translateY(120%);transition:transform .9s var(--spring)}
+.kamy.show{transform:none}
+.kamy.gone{transform:translateY(120%)}
+.kamy .fig{pointer-events:auto;width:118px;cursor:pointer;perspective:700px;border:0;background:none;padding:0}
+.kamy .fig img{width:100%;transform-origin:50% 100%;animation:sway 4.5s ease-in-out infinite;filter:drop-shadow(0 12px 18px rgba(0,0,0,.45))}
+.kamy .fig.hop img{animation:hop .9s var(--spring)}
+@keyframes sway{0%,100%{transform:rotateY(-10deg) rotateZ(-1deg) translateY(0)}50%{transform:rotateY(12deg) rotateZ(1.5deg) translateY(-6px)}}
+@keyframes hop{0%{transform:translateY(0) rotateY(0)}40%{transform:translateY(-22%) rotateY(180deg)}100%{transform:translateY(0) rotateY(360deg)}}
+.bubble{pointer-events:auto;position:relative;margin-bottom:150px;margin-left:-10px;max-width:250px;padding:14px 16px;border-radius:18px 18px 18px 4px;background:#fff;color:var(--ink);font-size:14px;line-height:1.45;box-shadow:0 18px 40px -14px rgba(0,0,0,.5);transform-origin:0 100%;animation:pop .6s var(--spring)}
+.bubble b{display:block;font:400 17px/1.2 var(--serif);margin-bottom:4px}
+.bubble a{display:inline-flex;margin-top:8px;color:var(--teal2);font-weight:600;text-decoration:none}
+.bubble .x{position:absolute;top:6px;right:6px;width:28px;height:28px;border:0;border-radius:50%;background:#eef1f1;cursor:pointer;color:var(--ink)}
+.bubble.hide{display:none}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+@media(max-width:700px){.kamy{bottom:74px;left:8px}.kamy .fig{width:74px}.bubble{margin-bottom:84px;max-width:200px;font-size:13px}}
 
 /* ---------- flutuantes ---------- */
 .wa{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;align-items:center;gap:10px;text-decoration:none}
 .wa span{padding:10px 14px;border-radius:14px;background:#fff;color:var(--ink);font-size:13px;box-shadow:0 10px 30px -10px rgba(0,0,0,.4);opacity:0;transform:translateX(10px);transition:.4s var(--ease)}
-.wa:hover span,.wa.hint span{opacity:1;transform:none}
+.wa:hover span{opacity:1;transform:none}
 .wa i{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);animation:bob 3s ease-in-out infinite}
 .wa svg{width:30px;height:30px}
 @keyframes bob{50%{transform:translateY(-5px)}}
@@ -332,6 +416,7 @@ footer .grid>div{overflow-wrap:anywhere}
 .dock.show{transform:none}
 .dock .btn{flex:1;justify-content:center;min-height:48px;font-size:14px;padding:0 14px}
 @media(max-width:700px){.dock{display:flex}.wa{bottom:86px}.wa span{display:none}}
+.confetti{position:fixed;width:9px;height:9px;border-radius:2px;z-index:90;pointer-events:none}
 
 /* ---------- modal ---------- */
 .modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(3,14,16,.75);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .35s}
@@ -354,11 +439,11 @@ footer .grid>div{overflow-wrap:anywhere}
 /* ---------- revelar ao rolar ---------- */
 .rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
 .rv.in{opacity:1;transform:none}
-.split .w{display:inline-block;overflow:hidden;vertical-align:bottom}
-.split .w>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease);transition-delay:calc(var(--i)*70ms + 200ms)}
+.split .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+.split .w>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s var(--ease);transition-delay:calc(var(--i)*60ms + 150ms)}
 .split.in .w>span{transform:none}
 
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.split .w>span{transform:none}.hero .bg{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.split .w>span{transform:none}.hero .bg{transform:none}.ph6 button{opacity:1;transform:none}.kamy{transform:none}}
 </style>
 </head>
 <body>
@@ -370,6 +455,7 @@ footer .grid>div{overflow-wrap:anywhere}
       <a href="#congresso">O congresso</a>
       <a href="#palestrantes">Palestrantes</a>
       <a href="#programacao">Programação</a>
+      <a href="#edicoes">Edições</a>
       <a href="#experiencia">Experiência</a>
       <a href="#local">Local</a>
       <a href="#ingressos">Ingressos</a>
@@ -388,20 +474,30 @@ footer .grid>div{overflow-wrap:anywhere}
   <canvas id="helix" aria-hidden="true"></canvas>
   <div class="wrap grid">
     <div>
-      <img class="mark rv" src="assets/img/logo-congresso.webp" alt="IX Congresso de Saúde Funcional Integrativa Lantana">
-      <h1 class="split">Ciência que transforma a prática clínica, agora em um <em>novo endereço</em>.</h1>
+      <div class="ix" id="heroix" role="img" aria-label="IX Congresso de Saúde Funcional Integrativa Lantana">
+        <div class="mk">
+          <img class="l-gray" src="assets/img/ix-gray.png" alt="">
+          <img class="l-teal" src="assets/img/ix-teal.png" alt="">
+          <img class="l-white" src="assets/img/ix-white.png" alt="">
+          <img class="l-i" src="assets/img/ix-i.png" alt="">
+        </div>
+        <span class="shine"></span>
+        <img class="tx" src="assets/img/ix-text.png" alt="">
+      </div>
+      <h1 class="split">Ciência que transforma a prática clínica, agora em um <em class="hl">novo endereço</em>.</h1>
       <div class="meta rv" style="--d:4">
-        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>25 e 26 de junho de 2027</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>23 e 24 de julho de 2027</span>
         <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Minascentro · Belo Horizonte</span>
       </div>
       <div class="ctas rv" style="--d:5">
-        <a href="#ingressos" class="btn pulse">Quero garantir minha vaga <span class="ar">→</span></a>
-        <a href="#programacao" class="btn ghost">Ver programação <span class="ar">→</span></a>
+        <a href="#ingressos" class="btn big pulse auto">Quero garantir minha vaga <span class="ar">→</span></a>
+        <a href="#programacao" class="btn ghost big">Ver programação <span class="ar">→</span></a>
       </div>
+      <p class="urg rv" style="--d:6"><i></i>Vagas limitadas · o 1º lote abre em breve</p>
     </div>
     <aside class="count rv" style="--d:6" aria-label="Contagem regressiva">
       <small>Faltam para a abertura do IX Congresso</small>
-      <div class="digits" id="digits">
+      <div class="digits">
         <div class="dg"><b id="cd-d">000</b><i>dias</i></div>
         <div class="dg"><b id="cd-h">00</b><i>horas</i></div>
         <div class="dg"><b id="cd-m">00</b><i>min</i></div>
@@ -420,33 +516,42 @@ footer .grid>div{overflow-wrap:anywhere}
   <div class="wrap row">
     <a class="path rv" href="#ingressos" style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg><b>Quero participar</b><small>Ingressos Essencial e Prime <i>→</i></small></a>
     <a class="path rv" href="#palestrantes" style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><b>Quem vai palestrar</b><small>Revelações em breve <i>→</i></small></a>
-    <a class="path rv" href="#local" style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg><b>Conhecer o local</b><small>Minascentro, centro de BH <i>→</i></small></a>
+    <a class="path rv" href="#edicoes" style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><b>Edições anteriores</b><small>Fotos de 2023 a 2026 <i>→</i></small></a>
     <a class="path rv" href="#marcas" style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"/></svg><b>Sou uma marca</b><small>Seja expositor e patrocinador <i>→</i></small></a>
   </div>
+  <div class="ticker" aria-hidden="true"><div class="in" id="tick1"></div></div>
 </section>
 
-<!-- SOBRE -->
+<!-- O CONGRESSO -->
 <section class="light about" id="congresso">
-  <div class="wrap">
-    <div class="grid">
+  <div class="wrap grid">
+    <div>
       <div class="rv">
         <div class="kick">O congresso</div>
-        <h2>Dois dias de ciência, conteúdo e negócios.</h2>
-        <p class="lead">Na 9ª edição, o Congresso de Saúde Funcional Integrativa Lantana reúne médicos, nutricionistas, prescritores e estudantes para atualização com profundidade e aplicação real no consultório.</p>
-        <p class="lead">São 27 anos do Grupo Lantana ao lado dos profissionais da saúde, com mais de 45 mil profissionais capacitados. Em 2027, o encontro muda de casa e ocupa o Minascentro, um patrimônio no coração de Belo Horizonte.</p>
-        <div class="ctas" style="margin-top:30px"><a href="#local" class="btn dark">Ver o novo endereço <span class="ar">→</span></a></div>
+        <h2>Dois dias de <em class="hl">ciência</em>, conteúdo e negócios.</h2>
+        <p class="lead">Na 9ª edição, o Congresso de Saúde Funcional Integrativa Lantana reúne quem prescreve e cuida, com atualização profunda e aplicação real no consultório. Em 2027, muda de casa: o Minascentro, no coração de BH.</p>
       </div>
-      <button class="video rv" style="--d:2" data-yt="3Z_yxa-3UBM" aria-label="Assistir ao vídeo do Congresso Lantana">
-        <img src="assets/img/exp-tendencias.webp" alt="" loading="lazy">
-        <span class="play"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span>
-        <span class="cap">Assista e conheça o Congresso Lantana</span>
-      </button>
+      <div class="pillars">
+        <div class="pillar rv" style="--d:1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 14h9"/></svg></span><div><b>Ciência</b><p>Palestras de especialistas com evidência e prática clínica.</p></div></div>
+        <div class="pillar rv" style="--d:2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/><path d="M10 8.5v4l3.5-2z"/></svg></span><div><b>Conteúdo</b><p>Cerca de 20 horas de programação em dois dias de imersão.</p></div></div>
+        <div class="pillar rv" style="--d:3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20a5 5 0 0 1 10 0M12 20a5 5 0 0 1 10 0"/></svg></span><div><b>Negócios</b><p>Feira com mais de 25 marcas e networking com quem prescreve.</p></div></div>
+      </div>
+      <div class="who rv" style="--d:4"><span>Médicos</span><span>Nutricionistas</span><span>Farmacêuticos</span><span>Prescritores</span><span>Estudantes</span></div>
     </div>
-    <div class="nums">
-      <div class="num rv" style="--d:0"><b data-n="400">0</b><span>congressistas</span></div>
-      <div class="num rv" style="--d:1"><b data-n="20" data-s="h">0</b><span>de conteúdo</span></div>
-      <div class="num rv" style="--d:2"><b data-n="25" data-p="+">0</b><span>expositores na feira</span></div>
-      <div class="num rv" style="--d:3"><b data-n="45" data-p="+" data-s=" mil">0</b><span>profissionais capacitados</span></div>
+    <div class="lab rv" style="--d:2" id="lab" aria-hidden="true">
+      <div class="stack" id="stack">
+        <img src="assets/img/ix-gray.png" alt="" data-z="-140" data-x="0">
+        <img src="assets/img/ix-teal.png" alt="" data-z="40" data-x="-28">
+        <img src="assets/img/ix-white.png" alt="" data-z="110" data-x="28">
+        <img src="assets/img/ix-i.png" alt="" data-z="180" data-x="-60">
+      </div>
+      <div class="orbit">
+        <span style="--r:-60deg"><b>2</b>dias</span>
+        <span style="--r:30deg"><b>20h</b>de conteúdo</span>
+        <span style="--r:120deg"><b>400</b>congressistas</span>
+        <span style="--r:210deg"><b>+25</b>marcas</span>
+      </div>
+      <span class="hint">Passe o mouse ou role a página</span>
     </div>
   </div>
 </section>
@@ -482,11 +587,40 @@ footer .grid>div{overflow-wrap:anywhere}
       </div>
       <div class="tabs rv" role="tablist" id="tabs">
         <span class="ind" id="ind"></span>
-        <button role="tab" aria-selected="true" data-day="0" id="tab0">Sexta · 25/06</button>
-        <button role="tab" aria-selected="false" data-day="1" id="tab1">Sábado · 26/06</button>
+        <button role="tab" aria-selected="true" data-day="0" id="tab0">Sexta · 23/07</button>
+        <button role="tab" aria-selected="false" data-day="1" id="tab1">Sábado · 24/07</button>
       </div>
     </div>
     <div class="tl" id="tl" role="tabpanel"></div>
+    <div class="ctas rv" style="margin-top:36px"><a href="#ingressos" class="btn dark">Garantir minha vaga nos dois dias <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- EDIÇÕES ANTERIORES -->
+<section class="eds" id="edicoes">
+  <div class="roman" id="roman" aria-hidden="true">VIII</div>
+  <div class="wrap">
+    <div class="head">
+      <div class="rv">
+        <div class="kick">Edições anteriores</div>
+        <h2>Oito edições de história. <em class="hl">A nona é sua.</em></h2>
+        <p class="lead">Escolha um ano e veja como foi.</p>
+      </div>
+    </div>
+    <div class="years rv" role="tablist" id="years"><span class="fill" id="yfill"></span></div>
+    <div class="ed" id="ed">
+      <div class="info">
+        <h3 id="ed-t"></h3>
+        <p id="ed-p"></p>
+        <span class="tagl" id="ed-l"></span>
+        <div class="ctas" style="margin-top:28px"><a href="#ingressos" class="btn pulse">Quero estar na 9ª edição <span class="ar">→</span></a></div>
+      </div>
+      <div class="ph6" id="ph6"></div>
+    </div>
+    <div class="watch">
+      <button class="video rv" data-yt="3Z_yxa-3UBM" aria-label="Assistir ao vídeo do Congresso Lantana"><img src="assets/img/exp-tendencias.webp" alt="" loading="lazy"><span class="play"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="cap">Assista e conheça o Congresso Lantana</span></button>
+      <div class="deps" id="deps"></div>
+    </div>
   </div>
 </section>
 
@@ -502,14 +636,9 @@ footer .grid>div{overflow-wrap:anywhere}
     </div>
     <div class="grid">
       <article class="tile rv" tabindex="0" style="--d:0"><img src="assets/img/exp-delicias.webp" alt="Mesa de coffee break" loading="lazy"><div><b>Coffee diferenciado</b><p>Zero glúten, zero açúcar e zero lactose, para manter a rotina saudável durante todo o evento.</p></div></article>
-      <article class="tile rv" tabindex="0" style="--d:1"><span class="badge">Exclusivo Prime</span><img src="assets/img/palco-trio.webp" alt="Participantes no palco" loading="lazy"><div><b>Lounge Prime</b><p>Espaço exclusivo para quem escolhe a experiência Prime, com mais conforto entre as palestras.</p></div></article>
+      <article class="tile rv" tabindex="0" style="--d:1"><span class="badge">Exclusivo Prime</span><img src="assets/img/edicoes/ed5-3.webp" alt="Lounge Prime de edição anterior" loading="lazy"><div><b>Lounge Prime</b><p>Espaço exclusivo para quem escolhe a experiência Prime, com mais conforto entre as palestras.</p></div></article>
       <article class="tile rv" tabindex="0" style="--d:2"><img src="assets/img/exp-networking.webp" alt="Grupo de congressistas" loading="lazy"><div><b>Estúdio de podcast</b><p>Conteúdo gravado durante o evento, com bastidores e conversas com quem faz a saúde integrativa.</p></div></article>
       <article class="tile rv" tabindex="0" style="--d:3"><img src="assets/img/exp-experiencia.webp" alt="Congressistas em espaço de fotos" loading="lazy"><div><b>Espaço instagramável</b><p>Cenário pensado para fotos e para compartilhar sua participação nas redes.</p></div></article>
-    </div>
-    <div class="why">
-      <div class="rv" style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20a5 5 0 0 1 10 0M12 20a5 5 0 0 1 10 0"/></svg><b>Networking qualificado</b><p>Conexões com médicos, nutricionistas e prescritores que vivem a mesma rotina que você.</p></div>
-      <div class="rv" style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><b>Tendências antes do mercado</b><p>Veja primeiro o que vai mudar a prática em saúde funcional e integrativa e aplique antes.</p></div>
-      <div class="rv" style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg><b>Feira com mais de 25 marcas</b><p>Lançamentos, amostras e contato direto com as marcas de nutrição e medicina.</p></div>
     </div>
   </div>
 </section>
@@ -545,6 +674,8 @@ footer .grid>div{overflow-wrap:anywhere}
   </div>
 </section>
 
+<div class="ticker gold" aria-hidden="true"><div class="in" id="tick2"></div></div>
+
 <!-- INGRESSOS -->
 <section class="light" id="ingressos">
   <div class="wrap">
@@ -559,7 +690,7 @@ footer .grid>div{overflow-wrap:anywhere}
       <article class="t rv" style="--d:0">
         <span class="lbl">Experiência</span>
         <h3>Lantana Essencial</h3>
-        <p class="who">Para quem busca atualização e conexão com o mercado.</p>
+        <p class="who2">Para quem busca atualização e conexão com o mercado.</p>
         <div class="price"><b id="p-ess">Em breve</b><small id="p-ess-s">Valor do 1º lote será divulgado na abertura</small></div>
         <ul>
           <li>2 dias completos de conteúdo científico</li>
@@ -574,7 +705,7 @@ footer .grid>div{overflow-wrap:anywhere}
         <span class="flag">Mais completo</span>
         <span class="lbl">Experiência</span>
         <h3>Lantana Prime</h3>
-        <p class="who">Para aproveitar o máximo, com conforto e prioridade.</p>
+        <p class="who2">Para aproveitar o máximo, com conforto e prioridade.</p>
         <div class="price"><b id="p-pri">Em breve</b><small id="p-pri-s">Valor do 1º lote será divulgado na abertura</small></div>
         <ul>
           <li>Tudo do Essencial</li>
@@ -589,21 +720,6 @@ footer .grid>div{overflow-wrap:anywhere}
       </article>
     </div>
     <div class="student rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><span>Estudante de graduação tem 50% de desconto no ingresso Essencial, com comprovação de matrícula no dia do evento.</span></div>
-  </div>
-</section>
-
-<!-- GALERIA -->
-<section id="galeria">
-  <div class="wrap">
-    <div class="head">
-      <div class="rv">
-        <div class="kick">Edições anteriores</div>
-        <h2>O que você vai viver</h2>
-      </div>
-      <div class="arrows rv"><button id="prev" aria-label="Foto anterior">←</button><button id="next" aria-label="Próxima foto">→</button></div>
-    </div>
-    <div class="rail rv" id="rail"></div>
-    <div class="deps" id="deps"></div>
   </div>
 </section>
 
@@ -646,10 +762,14 @@ footer .grid>div{overflow-wrap:anywhere}
 
 <!-- FINAL -->
 <section class="final">
-  <div class="wrap">
-    <h2 class="split">Dois dias podem mudar a forma como você conduz seus pacientes.</h2>
-    <p class="lead rv">25 e 26 de junho de 2027 · Minascentro, Belo Horizonte</p>
-    <div class="ctas rv"><a href="#ingressos" class="btn pulse">Garantir minha vaga <span class="ar">→</span></a><button class="btn ghost" data-open="lista">Entrar na lista de espera <span class="ar">→</span></button></div>
+  <div class="wrap grid">
+    <div>
+      <h2 class="split">Dois dias podem mudar a forma como você conduz seus pacientes.</h2>
+      <p class="lead rv">23 e 24 de julho de 2027 · Minascentro, Belo Horizonte</p>
+      <div class="ctas rv"><a href="#ingressos" class="btn big pulse auto" id="final-cta">Garantir minha vaga <span class="ar">→</span></a><button class="btn ghost big" data-open="lista">Entrar na lista de espera <span class="ar">→</span></button></div>
+      <p class="urg rv"><i></i>Vagas limitadas · o 1º lote abre em breve</p>
+    </div>
+    <div class="kbig" id="kbig"><img src="assets/img/kamy-guia.webp" alt="Dra. Kamy, mascote da Lantana" loading="lazy"></div>
   </div>
 </section>
 </main>
@@ -658,7 +778,7 @@ footer .grid>div{overflow-wrap:anywhere}
   <div class="wrap">
     <div class="grid">
       <div class="logos"><img src="assets/img/logo-congresso.webp" alt="IX Congresso Lantana"><img src="assets/img/logo-lantana-claro.png" alt="Lantana Saúde Personalizada" style="height:40px"></div>
-      <div><b>Evento</b>25 e 26 de junho de 2027<br>Minascentro<br>Av. Augusto de Lima, 785<br>Centro, Belo Horizonte, MG</div>
+      <div><b>Evento</b>23 e 24 de julho de 2027<br>Minascentro<br>Av. Augusto de Lima, 785<br>Centro, Belo Horizonte, MG</div>
       <div><b>Congressistas</b><a id="ft-wa" href="#" target="_blank" rel="noopener">WhatsApp de suporte</a><br>marketing2@farmacialantana.com.br</div>
       <div><b>Patrocínio</b>+55 31 99459-0052<br>marketing@farmacialantana.com.br<br><a href="https://congressolantana.com.br" target="_blank" rel="noopener">congressolantana.com.br</a></div>
     </div>
@@ -666,7 +786,12 @@ footer .grid>div{overflow-wrap:anywhere}
   </div>
 </footer>
 
-<a class="wa hint" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><span>Dúvidas? Fale com a gente</span><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></svg></i></a>
+<div class="kamy" id="kamy">
+  <button class="fig" id="kfig" aria-label="Dra. Kamy: mostrar dica"><img src="assets/img/kamy-guia.webp" alt=""></button>
+  <div class="bubble" id="kbub" role="status"><button class="x" id="kx" aria-label="Fechar dica">×</button><b id="kb-t"></b><span id="kb-p"></span><br><a id="kb-a" href="#ingressos"></a></div>
+</div>
+
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><span>Dúvidas? Fale com a gente</span><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></svg></i></a>
 
 <div class="dock" id="dock"><a href="#ingressos" class="btn">Garantir vaga</a><a href="#programacao" class="btn ghost">Programação</a></div>
 
@@ -678,9 +803,7 @@ footer .grid>div{overflow-wrap:anywhere}
     <form id="f-lista">
       <label>Nome<input id="fl-nome" name="nome" required autocomplete="name"></label>
       <label>Profissão
-        <select id="fl-prof" name="prof">
-          <option>Médico(a)</option><option>Nutricionista</option><option>Farmacêutico(a)</option><option>Outro prescritor</option><option>Estudante</option><option>Outra área</option>
-        </select>
+        <select id="fl-prof" name="prof"><option>Médico(a)</option><option>Nutricionista</option><option>Farmacêutico(a)</option><option>Outro prescritor</option><option>Estudante</option><option>Outra área</option></select>
       </label>
       <label>Interesse
         <select id="fl-int" name="int"><option>Lantana Essencial</option><option>Lantana Prime</option><option>Ainda não sei</option></select>
@@ -711,63 +834,55 @@ footer .grid>div{overflow-wrap:anywhere}
    CONFIG · edite aqui
    ========================================================= */
 const CONFIG = {
-  inicio: '2027-06-25T08:00:00-03:00',             // abertura (contagem regressiva)
+  inicio: '2027-07-23T08:00:00-03:00',              // abertura (contagem regressiva)
   whatsappSuporte: '5531998392004',                 // congressistas
   whatsappPatrocinio: '5531994590052',              // marcas / patrocínio
-  linkIngresso: { essencial: '', prime: '' },       // cole o link da Sympla/checkout; vazio = abre lista de espera
+  linkIngresso: { essencial: '', prime: '' },       // link da Sympla/checkout; vazio = abre lista de espera
   preco: { essencial: '', prime: '' },              // ex.: 'R$ 697' ; vazio = "Em breve"
   precoObs: { essencial: '', prime: '' },           // ex.: 'à vista · parcelamento disponível'
   endereco: 'Minascentro, Av. Augusto de Lima, 785 - Centro, Belo Horizonte - MG',
-  videoInstitucional: '3Z_yxa-3UBM',
   depoimentos: ['F96vTMAK2Rc','1WSC2fhJTEY','vPb7J5TWdGw','HQm0wNU0PeA'],
+  faixa: ['IX Congresso Lantana','23 e 24 de julho de 2027','Minascentro · BH','Garanta sua vaga'],
 };
 
-/* 12 palestrantes · preencha nome/area/tema/foto/bio quando confirmar.
-   Enquanto 'nome' estiver vazio, o card aparece como "a revelar".
-   foto: caminho da imagem, ex.: 'assets/img/palestrantes/nome.webp' */
+/* 12 palestrantes · preencha quando confirmar. Com 'nome' vazio, o card aparece como "a revelar".
+   foto: ex.: 'assets/img/palestrantes/nome.webp' */
 const PALESTRANTES = Array.from({length:12}, () => ({ nome:'', area:'', tema:'', foto:'', bio:'' }));
 
-/* Programação · troque os itens quando a grade sair (tipo: 'palestra' | 'pausa') */
-const PROGRAMACAO = [
-  { dia:'Sexta-feira, 25 de junho', itens:[
-    {h:'Manhã', t:'Credenciamento Geral e Prime', tipo:'pausa'},
-    {h:'Manhã', t:'', tipo:'palestra'},
-    {h:'Intervalo', t:'Coffee break e visita à feira de negócios', tipo:'pausa'},
-    {h:'Manhã', t:'', tipo:'palestra'},
-    {h:'Almoço', t:'Pausa para almoço', tipo:'pausa'},
-    {h:'Tarde', t:'', tipo:'palestra'},
-    {h:'Tarde', t:'', tipo:'palestra'},
-    {h:'Noite', t:'Encerramento do dia', tipo:'pausa'},
-  ]},
-  { dia:'Sábado, 26 de junho', itens:[
-    {h:'Manhã', t:'Credenciamento Geral e Prime', tipo:'pausa'},
-    {h:'Manhã', t:'', tipo:'palestra'},
-    {h:'Intervalo', t:'Coffee break e visita à feira de negócios', tipo:'pausa'},
-    {h:'Manhã', t:'', tipo:'palestra'},
-    {h:'Almoço', t:'Pausa para almoço', tipo:'pausa'},
-    {h:'Tarde', t:'', tipo:'palestra'},
-    {h:'Tarde', t:'', tipo:'palestra'},
-    {h:'Noite', t:'Encerramento geral', tipo:'pausa'},
-  ]},
+/* Programação · troque quando a grade sair (tipo: 'palestra' | 'pausa') */
+const BASE = d => [
+  {h:'Manhã', t:'Credenciamento Geral e Prime', tipo:'pausa'},
+  {h:'Manhã', t:'', tipo:'palestra'},
+  {h:'Intervalo', t:'Coffee break e visita à feira de negócios', tipo:'pausa'},
+  {h:'Manhã', t:'', tipo:'palestra'},
+  {h:'Almoço', t:'Pausa para almoço', tipo:'pausa'},
+  {h:'Tarde', t:'', tipo:'palestra'},
+  {h:'Tarde', t:'', tipo:'palestra'},
+  {h:'Noite', t:d, tipo:'pausa'},
+];
+const PROGRAMACAO = [ {itens:BASE('Encerramento do dia')}, {itens:BASE('Encerramento geral')} ];
+
+/* Edições anteriores · fotos em assets/img/edicoes */
+const EDICOES = [
+  {r:'V',   n:'5ª edição', ano:'2023', txt:'Lounge Prime, espaços de experiência e muitas ativações das marcas parceiras.', tag:'5º Congresso Lantana', f:'ed5'},
+  {r:'VI',  n:'6ª edição', ano:'2024', txt:'Plateia participativa, sorteios no palco e a energia de quem vive a saúde integrativa.', tag:'6º Congresso Lantana', f:'ed6'},
+  {r:'VII', n:'7ª edição', ano:'2025', txt:'Auditório cheio, feira de negócios movimentada e dois dias de troca entre profissionais.', tag:'7º Congresso Lantana', f:'ed7'},
+  {r:'VIII',n:'8ª edição', ano:'2026', txt:'No Cine Theatro Brasil, o congresso passou a se chamar Congresso de Saúde Funcional Integrativa Lantana.', tag:'VIII Congresso · Cine Theatro Brasil', f:'ed8'},
 ];
 
-const GALERIA = [
-  ['galeria-4','Feira de negócios lotada'],['galeria-3','Auditório durante palestra'],['exp-estandes','Stand de expositor'],
-  ['galeria-1','Congressistas na feira'],['exp-marcas','Congressistas com materiais das marcas'],['galeria-5','Ativação com produtos'],
-  ['galeria-6','Equipe de expositor'],['galeria-2','Mascote e participantes'],['exp-delicias','Coffee break'],
-];
-
-const FAQ = [
-  ['Vou receber certificado?','Sim. O certificado digital chega no e-mail usado na compra, até 15 dias após o evento. Basta fazer o check-in no congresso.'],
-  ['Preciso comprar ingresso para cada dia?','Não. O ingresso é único e dá acesso completo aos dois dias de congresso.'],
-  ['Posso participar de apenas um dia?','O ingresso foi pensado para a experiência completa, por isso dá acesso aos dois dias de conteúdo.'],
-  ['O ingresso é pessoal?','Sim. Ele é nominal e validado com documento oficial com foto no credenciamento.'],
-  ['O que muda no ingresso Prime?','Além de tudo do Essencial: entrada prioritária, assento reservado perto do palco, Lounge Prime, coffee exclusivo, brinde na sacola Prime, gravações por 90 dias e e-book com o resumo das palestras.'],
-  ['Sou estudante, tenho desconto?','Sim. Estudantes de graduação têm 50% de desconto no ingresso Essencial. Leve carteirinha estudantil ou comprovante de matrícula atualizado e documento com foto: a validação é feita no dia do evento.'],
-  ['Posso cancelar minha inscrição?','Sim. O reembolso pode ser pedido em até 7 dias após a compra, conforme o Código de Defesa do Consumidor, pelo titular, no e-mail marketing2@farmacialantana.com.br, com nome completo e CPF.'],
-  ['O que levar no dia?','Documento com foto e o comprovante de inscrição.'],
-  ['Onde fica o Minascentro?','Av. Augusto de Lima, 785, Centro de Belo Horizonte, perto de hotéis, restaurantes e serviços. Use os botões de rota na seção Local.'],
-];
+/* Falas da Dra. Kamy por seção */
+const KAMY = {
+  topo:        ['Oi, eu sou a Dra. Kamy!', 'Vou te acompanhar pelo IX Congresso. Bora?', 'Ver ingressos', '#ingressos'],
+  congresso:   ['Dois dias inteiros!', 'Ciência, conteúdo e negócios no mesmo lugar.', 'Ver programação', '#programacao'],
+  palestrantes:['Segredo guardado…', 'Os palestrantes serão revelados aos poucos.', 'Quero ser avisada(o)', '#lista'],
+  programacao: ['Agenda anotada?', 'Sexta 23 e sábado 24 de julho.', 'Garantir vaga', '#ingressos'],
+  edicoes:     ['Olha que lindo!', 'Cada edição foi maior que a anterior.', 'Quero estar na 9ª', '#ingressos'],
+  experiencia: ['Tem coffee sem glúten!', 'E lounge exclusivo para quem é Prime.', 'Ver o Prime', '#ingressos'],
+  local:       ['Casa nova!', 'O Minascentro fica no centro de BH.', 'Como chegar', '#local'],
+  ingressos:   ['Essencial ou Prime?', 'O Prime tem assento perto do palco e gravações.', 'Falar com a equipe', '#wa'],
+  marcas:      ['É de uma marca?', 'Fale com o time e receba a proposta.', 'Quero patrocinar', '#marcas'],
+  faq:         ['Ficou com dúvida?', 'Chama a gente no WhatsApp!', 'Abrir WhatsApp', '#wa'],
+};
 
 /* ========================================================= */
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -783,6 +898,10 @@ $('#r-uber').href = `https://m.uber.com/ul/?action=setPickup&pickup=my_location&
 const sup = wa(CONFIG.whatsappSuporte, 'Olá! Tenho uma dúvida sobre o IX Congresso Lantana 2027.');
 ['#wa','#faq-wa','#ft-wa'].forEach(s => $(s).href = sup);
 $('#sponsor-wa').href = wa(CONFIG.whatsappPatrocinio, 'Olá! Tenho interesse em patrocinar o IX Congresso Lantana 2027 e gostaria de receber a proposta comercial.');
+
+/* faixas corridas */
+const tk = CONFIG.faixa.map(t => `<a href="#ingressos">${esc(t)}</a>`).join('');
+$('#tick1').innerHTML = $('#tick2').innerHTML = tk + tk + tk + tk;
 
 /* preços e compra */
 for (const k of ['essencial','prime']) {
@@ -816,12 +935,12 @@ $$('[data-bio]').forEach(b => b.addEventListener('click', () => {
 const tl = $('#tl');
 const drawDay = d => {
   tl.innerHTML = PROGRAMACAO[d].itens.map((it, i) => `
-    <div class="slot ${it.tipo === 'pausa' ? 'brk' : ''} rv in" style="--d:${i}">
+    <div class="slot ${it.tipo === 'pausa' ? 'brk' : ''}">
       <time>${esc(it.h)}</time>
       <div>${it.tipo === 'pausa' ? `<b>${esc(it.t)}</b>` : it.t ? `<b>${esc(it.t)}</b>${it.nome ? `<p>${esc(it.nome)}</p>` : ''}` : `<b>Palestra a confirmar</b><span class="sk"></span>`}</div>
       <span class="tag">${it.tipo === 'pausa' ? 'Pausa' : 'Palestra'}</span>
     </div>`).join('');
-  if (!reduce) tl.animate([{opacity:0, transform:'translateY(14px)'},{opacity:1, transform:'none'}], {duration:500, easing:'cubic-bezier(.2,.8,.2,1)'});
+  if (!reduce) [...tl.children].forEach((c, i) => c.animate([{opacity:0, transform:'translateY(14px)'},{opacity:1, transform:'none'}], {duration:500, delay:i*50, fill:'backwards', easing:'cubic-bezier(.2,.8,.2,1)'}));
   $$('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.day == d));
   const on = $(`#tab${d}`), ind = $('#ind');
   ind.style.left = on.offsetLeft + 'px'; ind.style.width = on.offsetWidth + 'px';
@@ -829,18 +948,31 @@ const drawDay = d => {
 $$('#tabs button').forEach(b => b.addEventListener('click', () => drawDay(+b.dataset.day)));
 $('#tabs').addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const d = $('#tab1').getAttribute('aria-selected') === 'true' ? 0 : 1; drawDay(d); $('#tab'+d).focus(); } });
 
-/* galeria */
-const rail = $('#rail');
-rail.innerHTML = GALERIA.map(([f, a]) => `<button class="shot" data-src="assets/img/${f}.webp" aria-label="Ampliar foto: ${esc(a)}"><img src="assets/img/${f}.webp" alt="${esc(a)}" loading="lazy"></button>`).join('');
-const step = dir => rail.scrollBy({left: dir * rail.firstElementChild.offsetWidth * 1.03, behavior: reduce ? 'auto' : 'smooth'});
-$('#prev').addEventListener('click', () => step(-1)); $('#next').addEventListener('click', () => step(1));
-rail.tabIndex = 0;
-rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
-rail.addEventListener('click', e => { const s = e.target.closest('.shot'); if (s) { $('#lbimg').src = s.dataset.src; $('#lbimg').alt = s.querySelector('img').alt; openM('foto'); } });
+/* edições anteriores */
+const yrs = $('#years');
+yrs.insertAdjacentHTML('beforeend', EDICOES.map((e, i) => `<button role="tab" aria-selected="false" data-e="${i}"><i>${e.r}</i>${e.ano}</button>`).join(''));
+let curE = EDICOES.length - 1, autoE = true;
+const showEd = i => {
+  curE = i; const e = EDICOES[i];
+  $$('#years button').forEach(b => b.setAttribute('aria-selected', +b.dataset.e === i));
+  $('#yfill').style.width = (i / (EDICOES.length - 1) * (100 - 100 / EDICOES.length) + 4) + '%';
+  $('#ed-t').textContent = `${e.n} · ${e.ano}`; $('#ed-p').textContent = e.txt; $('#ed-l').textContent = e.tag;
+  $('#roman').textContent = e.r;
+  const g = $('#ph6'); g.classList.remove('in');
+  g.innerHTML = [1,2,3,4,5,6].map((n, k) => `<button style="--i:${k}" data-src="assets/img/edicoes/${e.f}-${n}.webp" aria-label="Ampliar foto ${k+1} da ${esc(e.n)}"><img src="assets/img/edicoes/${e.f}-${n}.webp" alt="Foto da ${esc(e.n)} do Congresso Lantana" loading="lazy"></button>`).join('');
+  requestAnimationFrame(() => requestAnimationFrame(() => g.classList.add('in')));
+  if (!reduce) $('#ed .info').animate([{opacity:0, transform:'translateX(-20px)'},{opacity:1, transform:'none'}], {duration:600, easing:'cubic-bezier(.2,.8,.2,1)'});
+};
+yrs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { autoE = false; showEd(+b.dataset.e); } });
+yrs.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { autoE = false; const n = (curE + (e.key === 'ArrowRight' ? 1 : -1) + EDICOES.length) % EDICOES.length; showEd(n); $(`#years [data-e="${n}"]`).focus(); } });
+showEd(curE);
+let edVisible = false;
+setInterval(() => { if (autoE && edVisible && !reduce) showEd((curE + 1) % EDICOES.length); }, 6500);
+document.addEventListener('click', e => { const s = e.target.closest('.ph6 button'); if (s) { $('#lbimg').src = s.dataset.src; $('#lbimg').alt = s.querySelector('img').alt; openM('foto'); } });
 
-/* depoimentos */
-const posters = ['galeria-1','exp-networking','galeria-6','exp-marcas'];
-$('#deps').innerHTML = CONFIG.depoimentos.map((id, i) => `<button class="video rv" style="--d:${i}" data-yt="${esc(id)}" aria-label="Assistir ao depoimento ${i+1}"><img src="assets/img/${posters[i % 4]}.webp" alt="" loading="lazy"><span class="play"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="cap">Depoimento ${i+1}</span></button>`).join('');
+/* depoimentos + vídeos */
+const posters = ['edicoes/ed7-1','edicoes/ed6-1','edicoes/ed8-1','edicoes/ed7-2'];
+$('#deps').innerHTML = CONFIG.depoimentos.map((id, i) => `<button class="video rv" style="--d:${i}" data-yt="${esc(id)}" aria-label="Assistir ao depoimento ${i+1}"><img src="assets/img/${posters[i % 4]}.webp" alt="" loading="lazy"><span class="play"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span><span class="cap">Depoimento ${i+1}</span></button>`).join('');
 document.addEventListener('click', e => {
   const v = e.target.closest('[data-yt]'); if (!v || v.querySelector('iframe')) return;
   v.insertAdjacentHTML('beforeend', `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.dataset.yt)}?autoplay=1&rel=0&modestbranding=1" title="Vídeo do Congresso Lantana" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`);
@@ -851,6 +983,17 @@ const logos = Array.from({length:17}, (_, i) => `<img src="assets/img/parceiros/
 $('#marq').innerHTML = logos + logos;
 
 /* faq */
+const FAQ = [
+  ['Vou receber certificado?','Sim. O certificado digital chega no e-mail usado na compra, até 15 dias após o evento. Basta fazer o check-in no congresso.'],
+  ['Preciso comprar ingresso para cada dia?','Não. O ingresso é único e dá acesso completo aos dois dias de congresso.'],
+  ['Posso participar de apenas um dia?','O ingresso foi pensado para a experiência completa, por isso dá acesso aos dois dias de conteúdo.'],
+  ['O ingresso é pessoal?','Sim. Ele é nominal e validado com documento oficial com foto no credenciamento.'],
+  ['O que muda no ingresso Prime?','Além de tudo do Essencial: entrada prioritária, assento reservado perto do palco, Lounge Prime, coffee exclusivo, brinde na sacola Prime, gravações por 90 dias e e-book com o resumo das palestras.'],
+  ['Sou estudante, tenho desconto?','Sim. Estudantes de graduação têm 50% de desconto no ingresso Essencial. Leve carteirinha estudantil ou comprovante de matrícula atualizado e documento com foto: a validação é feita no dia do evento.'],
+  ['Posso cancelar minha inscrição?','Sim. O reembolso pode ser pedido em até 7 dias após a compra, conforme o Código de Defesa do Consumidor, pelo titular, no e-mail marketing2@farmacialantana.com.br, com nome completo e CPF.'],
+  ['O que levar no dia?','Documento com foto e o comprovante de inscrição.'],
+  ['Onde fica o Minascentro?','Av. Augusto de Lima, 785, Centro de Belo Horizonte, perto de hotéis, restaurantes e serviços. Use os botões de rota na seção Local.'],
+];
 $('#faqlist').innerHTML = FAQ.map(([q, a]) => `<details><summary>${esc(q)}<i></i></summary><div class="ans">${esc(a)}</div></details>`).join('');
 $$('#faqlist details').forEach(d => d.addEventListener('toggle', () => { if (d.open) $$('#faqlist details').forEach(o => o !== d && (o.open = false)); }));
 
@@ -910,23 +1053,64 @@ $$('.split').forEach(h => {
   walk(h);
 });
 
-/* revelar ao rolar + contadores */
-const count = el => {
-  const n = +el.dataset.n, p = el.dataset.p || '', s = el.dataset.s || '', t0 = performance.now(), dur = reduce ? 0 : 1600;
-  const f = t => { const k = dur ? Math.min(1, (t - t0) / dur) : 1; el.textContent = p + Math.round(n * (1 - (1 - k) ** 3)) + s; if (k < 1) requestAnimationFrame(f); };
-  requestAnimationFrame(f);
+/* confete (botão final) */
+const confetti = (x, y) => {
+  if (reduce) return;
+  const cols = ['#00b9b9','#c99a4a','#ffffff','#e2bd74','#008a8a'];
+  for (let i = 0; i < 46; i++) {
+    const c = document.createElement('span'); c.className = 'confetti';
+    c.style.background = cols[i % cols.length]; c.style.left = x + 'px'; c.style.top = y + 'px';
+    document.body.append(c);
+    const a = Math.random() * Math.PI * 2, v = 120 + Math.random() * 220;
+    c.animate([{transform:'translate(0,0) rotate(0)', opacity:1},{transform:`translate(${Math.cos(a)*v}px,${Math.sin(a)*v + 260}px) rotate(${Math.random()*720}deg)`, opacity:0}], {duration:1200 + Math.random()*500, easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish = () => c.remove();
+  }
 };
+$('#final-cta').addEventListener('click', e => confetti(e.clientX, e.clientY));
+
+/* revelar ao rolar + seção visível */
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
   e.target.classList.add('in'); io.unobserve(e.target);
-  e.target.querySelectorAll('[data-n]').forEach(count);
   if (e.target.classList.contains('reveal-bar')) $('#revbar').style.width = Math.max(4, revealed / PALESTRANTES.length * 100) + '%';
 }), {threshold: .15, rootMargin: '0px 0px -6% 0px'});
-$$('.rv,.split').forEach(el => io.observe(el));
-setTimeout(() => $$('#topo .rv,#topo .split').forEach(el => el.classList.add('in')), 120);
+$$('.rv,.split,#kbig').forEach(el => io.observe(el));
+const edObs = new IntersectionObserver(es => es.forEach(e => edVisible = e.isIntersecting), {threshold: .3});
+edObs.observe($('#edicoes'));
+setTimeout(() => { $('#heroix').classList.add('play'); $$('#topo .rv,#topo .split').forEach(el => el.classList.add('in')); }, 150);
 
-/* nav: fundo, progresso, seção ativa, dock */
+/* Dra. Kamy guia */
+const kamy = $('#kamy'), bub = $('#kbub');
+let kSec = '', kClosed = false;
+const kSay = id => {
+  const k = KAMY[id]; if (!k || id === kSec) return; kSec = id;
+  $('#kb-t').textContent = k[0]; $('#kb-p').textContent = k[1];
+  const a = $('#kb-a'); a.textContent = k[2] + ' →'; a.dataset.go = k[3]; a.href = k[3].startsWith('#') && $(k[3]) && k[3] !== '#wa' ? k[3] : '#';
+  if (!kClosed) { bub.classList.remove('hide'); bub.style.animation = 'none'; bub.offsetWidth; bub.style.animation = ''; }
+  const f = $('#kfig'); f.classList.remove('hop'); f.offsetWidth; f.classList.add('hop');
+};
+$('#kb-a').addEventListener('click', e => {
+  const g = e.currentTarget.dataset.go;
+  if (g === '#wa') { e.preventDefault(); $('#wa').click(); }
+  if (g === '#lista') { e.preventDefault(); openM('lista'); }
+});
+$('#kx').addEventListener('click', () => { kClosed = true; bub.classList.add('hide'); });
+$('#kfig').addEventListener('click', () => { kClosed = false; bub.classList.remove('hide'); const f = $('#kfig'); f.classList.remove('hop'); f.offsetWidth; f.classList.add('hop'); });
+setTimeout(() => { kamy.classList.add('show'); kSay('topo'); }, 2600);
+
+/* rolagem: nav, progresso, dock, parallax, logo 3D, Kamy */
 const links = $$('#menu a'), secs = links.map(a => $(a.getAttribute('href')));
+const kSecs = Object.keys(KAMY).map(id => [id, $('#' + id)]).filter(x => x[1]);
+const stack = $('#stack'), lab = $('#lab'), layers = [...stack.children];
+let tx = 0, ty = 0;
+const drawLab = () => {
+  const r = lab.getBoundingClientRect();
+  const p = Math.min(1, Math.max(0, 1 - (r.top + r.height / 2) / innerHeight));
+  const ex = Math.sin(p * Math.PI);
+  stack.style.transform = `rotateY(${(p - .5) * 70 + tx * 25}deg) rotateX(${-ty * 20 + 8}deg)`;
+  layers.forEach(l => l.style.transform = `translate3d(${+l.dataset.x * ex}%,0,${+l.dataset.z * ex}px)`);
+};
+lab.addEventListener('pointermove', e => { const r = lab.getBoundingClientRect(); tx = (e.clientX - r.left) / r.width - .5; ty = (e.clientY - r.top) / r.height - .5; drawLab(); });
+lab.addEventListener('pointerleave', () => { tx = ty = 0; drawLab(); });
 const onScroll = () => {
   const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
   $('#bar').classList.toggle('solid', y > 40);
@@ -934,14 +1118,17 @@ const onScroll = () => {
   $('#dock').classList.toggle('show', y > innerHeight * .8);
   let cur = -1; secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < innerHeight * .4) cur = i; });
   links.forEach((a, i) => a.classList.toggle('on', i === cur));
+  let ks = 'topo'; kSecs.forEach(([id, el]) => { if (el.getBoundingClientRect().top < innerHeight * .5) ks = id; });
+  if (kamy.classList.contains('show')) kSay(ks);
+  kamy.classList.toggle('gone', y > h - innerHeight * .9);
   if (!reduce) {
     $('#herobg').style.translate = `0 ${y * .25}px`;
     const v = $('#local').getBoundingClientRect();
     $('#bigword').style.transform = `translateX(${Math.min(0, v.top * .2 - innerHeight * .15)}px)`;
+    drawLab();
   }
 };
 addEventListener('scroll', onScroll, {passive: true}); onScroll();
-setTimeout(() => $('#wa').classList.remove('hint'), 5000);
 
 /* botões: ripple + magnetismo; cards: luz e inclinação */
 document.addEventListener('pointerdown', e => {
@@ -960,6 +1147,8 @@ if (!reduce && matchMedia('(hover:hover)').matches) {
     c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-6px)`; });
     c.addEventListener('pointerleave', () => c.style.transform = '');
   });
+  const ki = $('#kfig img');
+  addEventListener('pointermove', e => { ki.style.translate = `${(e.clientX / innerWidth - .5) * 6}px 0`; });
 }
 
 /* hélice de DNA animada (eco do símbolo do IX) */

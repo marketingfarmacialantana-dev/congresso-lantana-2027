@@ -1,0 +1,17 @@
+PROMPT · DRA. KAMY 3D · ROUPA FORMAL (IX CONGRESSO LANTANA 2027)
+Use no ChatGPT ou Gemini, anexando a imagem da Dra. Kamy 3D natalina (DRA,KAMY 3D NATALINA.jpeg) como referência do rosto.
+
+Personagem 3D estilo animação Pixar/Disney, a mesma Dra. Kamy da imagem de referência: mulher de cabelo loiro ondulado na altura dos ombros, óculos de armação turquesa, brincos de pérola, sorriso largo e simpático. Mantenha exatamente o mesmo rosto, o cabelo e os óculos.
+
+Roupa formal e elegante para um congresso científico: terninho (blazer e calça) azul-petróleo escuro (#0A2B30), blusa de seda branca, scarpin nude, colar fino dourado. Um crachá pendurado no pescoço, com fita turquesa (#00B9B9) e cartão branco liso, sem nenhum texto escrito.
+
+Pose: corpo inteiro, em pé, levemente virada de lado, acenando com a mão direita e com a mão esquerda na cintura, postura confiante e acolhedora.
+
+Fundo branco liso (#FFFFFF), sem sombra no chão, sem cenário e sem nenhum texto, logo ou letra na imagem. Iluminação de estúdio suave, alta resolução, imagem vertical 2:3.
+
+VARIAÇÕES (mesma roupa; gere uma por vez se quiser mais poses):
+2) apontando com o dedo indicador para o lado direito, como quem apresenta algo;
+3) segurando um tablet junto ao peito e sorrindo;
+4) fazendo joinha com a mão direita.
+
+Depois de gerar, salve em Downloads e me avise: eu recorto o fundo e troco na LP (arquivo assets/img/kamy-guia.webp).
