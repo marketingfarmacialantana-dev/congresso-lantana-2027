@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>IX Congresso Lantana 2027</title>
-<meta name="claude:search" content="Landing page do IX Congresso de Saúde Funcional Integrativa Lantana, em 23 e 24 de julho de 2027 no Minascentro, Belo Horizonte. Tem logo animado em camadas 3D, contagem regressiva, espaço para 12 palestrantes, programação, edições anteriores com fotos, ingressos Essencial e Prime, local com rotas e perguntas frequentes. Visual escuro azul-petróleo com turquesa e dourado. Site de evento, página de inscrição de congresso.">
+<meta name="claude:search" content="Landing page do IX Congresso de Saúde Funcional Integrativa Lantana, em 23 e 24 de julho de 2027 no Minascentro, Belo Horizonte. Tem logo animado em camadas 3D, contagem regressiva, edições anteriores com fotos, experiência do congressista, local com rotas, marcas parceiras e lista de espera pelo WhatsApp. Visual escuro azul-petróleo com turquesa e dourado. Site de evento, página de inscrição de congresso.">
 <meta name="description" content="IX Congresso de Saúde Funcional Integrativa Lantana · 23 e 24 de julho de 2027 · Minascentro, Belo Horizonte.">
 <style>
 @font-face{font-family:Conso;src:url(assets/fonts/Conso-Light.ttf) format("truetype");font-weight:300;font-display:swap}
@@ -134,7 +134,7 @@ em.hl{font-style:italic;color:var(--teal)}
 
 /* ---------- atalhos ---------- */
 .paths{margin-top:-90px;position:relative;z-index:2;padding:0}
-.paths .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.paths .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .path{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;min-height:150px;border-radius:20px;text-decoration:none;background:var(--petrol);border:1px solid var(--line);overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
 .path::before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(0,185,185,.22),transparent 60%);opacity:0;transition:opacity .4s}
 .path:hover{transform:translateY(-6px);border-color:rgba(0,185,185,.5)}
@@ -145,7 +145,7 @@ em.hl{font-style:italic;color:var(--teal)}
 .path small{font-size:13px;color:#9fb3b6;margin-top:auto;display:flex;justify-content:space-between;align-items:center}
 .path small i{font-style:normal;transition:transform .4s var(--ease)}
 .path:hover small i{transform:translateX(6px)}
-@media(max-width:860px){.paths .row{grid-template-columns:repeat(2,minmax(0,1fr))}.paths{margin-top:-60px}}
+@media(max-width:860px){.paths .row{grid-template-columns:1fr}.paths{margin-top:-60px}}
 
 /* ---------- faixa corrida ---------- */
 .ticker{overflow:hidden;padding:18px 0;margin-top:clamp(56px,8vw,90px);border-block:1px solid var(--line);background:var(--deep)}
@@ -183,51 +183,6 @@ em.hl{font-style:italic;color:var(--teal)}
 .lab .hint{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:12px;color:#9fb3b6}
 @media(max-width:860px){.about .grid{grid-template-columns:1fr}}
 @media(max-width:600px){.orbit span{font-size:12px;padding:7px 11px;transform:rotate(var(--r)) translateX(31cqw) rotate(calc(-1 * var(--r)))}.orbit span b{font-size:16px}.lab .hint{display:none}}
-
-/* ---------- palestrantes ---------- */
-.spk{background:radial-gradient(60% 50% at 50% 0%,rgba(0,138,138,.25),transparent 70%),var(--deep)}
-.reveal-bar{display:flex;align-items:center;gap:14px;font-size:14px;color:#9fb3b6}
-.reveal-bar .track{width:160px;height:6px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}
-.reveal-bar .track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width 1.4s var(--ease)}
-.speakers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.card{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(170deg,var(--petrol2),var(--petrol) 60%,var(--deep));border:1px solid var(--line);transition:transform .5s var(--ease),border-color .5s,box-shadow .5s}
-.card:hover{border-color:rgba(0,185,185,.55);box-shadow:0 30px 60px -30px rgba(0,185,185,.45)}
-.card .ph{position:relative;aspect-ratio:4/4.4;overflow:hidden;display:grid;place-items:end center}
-.card .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2);transition:transform .8s var(--ease),filter .6s}
-.card:hover .ph img{transform:scale(1.05);filter:none}
-.card .sil{width:74%;color:rgba(0,185,185,.38);transition:color .5s}
-.card:hover .sil{color:rgba(0,185,185,.65)}
-.card .scan{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0 46%,rgba(0,185,185,.28) 50%,transparent 54% 100%);background-size:100% 220%;animation:scan 3.8s linear infinite;opacity:.6;mix-blend-mode:screen}
-.card .q{position:absolute;top:16px;left:16px;font-size:12px;padding:6px 11px;border-radius:999px;background:rgba(6,26,30,.7);border:1px solid var(--line);color:var(--teal)}
-.card .tx{padding:18px 18px 20px}
-.card .tx b{display:block;font:400 21px/1.15 var(--serif);color:#fff}
-.card .tx span{display:block;font-size:13px;color:#9fb3b6;margin-top:6px}
-.card .tx em{display:block;font-style:normal;font-size:13px;color:var(--teal);margin-top:10px}
-.sk{display:block;height:10px;border-radius:6px;background:linear-gradient(90deg,rgba(255,255,255,.07),rgba(255,255,255,.16),rgba(255,255,255,.07));background-size:200% 100%;animation:sk 1.8s linear infinite;margin-top:10px}
-.card .more{margin-top:14px;background:none;border:0;padding:0;color:#fff;font:400 13px var(--sans);display:inline-flex;gap:8px;align-items:center;cursor:pointer;min-height:32px}
-@keyframes scan{from{background-position:0 120%}to{background-position:0 -120%}}
-@keyframes sk{to{background-position:-200% 0}}
-.notify{margin-top:40px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;padding:24px 28px;border-radius:22px;border:1px dashed rgba(0,185,185,.45);background:rgba(0,185,185,.05)}
-.notify p{font-size:16px;color:#d7e0e1;max-width:56ch}
-.note{font-size:13px;color:#7f9598;margin-top:14px}
-@media(max-width:1020px){.speakers{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.speakers{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .tx{padding:14px}.card .tx b{font-size:18px}}
-
-/* ---------- programação ---------- */
-.tabs{display:inline-flex;padding:6px;border-radius:999px;background:#efe6d3;position:relative}
-.tabs button{position:relative;z-index:1;min-height:48px;padding:0 22px;border:0;background:none;border-radius:999px;font:400 15px var(--sans);color:#4f6164;cursor:pointer;transition:color .3s}
-.tabs button[aria-selected=true]{color:#fff}
-.tabs .ind{position:absolute;top:6px;bottom:6px;border-radius:999px;background:var(--petrol);transition:left .45s var(--ease),width .45s var(--ease)}
-.tl{margin-top:36px;display:grid;gap:10px}
-.slot{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:20px;align-items:center;padding:20px 24px;border-radius:18px;background:#fff;border:1px solid rgba(23,40,43,.08);transition:transform .4s var(--ease),box-shadow .4s}
-.slot:hover{transform:translateX(6px);box-shadow:0 16px 40px -24px rgba(10,43,48,.45)}
-.slot time{font:400 15px var(--sans);color:var(--teal2)}
-.slot b{font:400 20px/1.2 var(--serif);color:var(--ink)}
-.slot p{font-size:14px;color:#5a6b6e;margin-top:4px}
-.slot .tag{font-size:12px;padding:6px 12px;border-radius:999px;background:#eef6f6;color:var(--teal2)}
-.slot.brk{background:transparent;border-style:dashed}
-.slot .sk{background:linear-gradient(90deg,#eef1f1,#dfe7e8,#eef1f1);background-size:200% 100%;max-width:340px;height:12px;margin-top:8px}
-@media(max-width:640px){.slot{grid-template-columns:1fr;gap:6px}.slot .tag{justify-self:start}}
 
 /* ---------- edições anteriores ---------- */
 .eds{background:var(--petrol);overflow:hidden}
@@ -304,37 +259,6 @@ em.hl{font-style:italic;color:var(--teal)}
 .chip svg{width:17px;height:17px;color:var(--teal)}
 @media(max-width:900px){.venue .grid{grid-template-columns:1fr}.mosaic{grid-auto-rows:90px}}
 
-/* ---------- ingressos ---------- */
-.tix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch;max-width:1020px;margin:0 auto}
-.t{position:relative;padding:34px;border-radius:28px;background:#fff;border:1px solid rgba(23,40,43,.1);display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s}
-.t:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(10,43,48,.5)}
-.t.prime{background:var(--petrol);color:#c4d2d4;border:0;isolation:isolate}
-.t.prime::before{content:"";position:absolute;inset:-1.5px;border-radius:29px;z-index:-1;background:conic-gradient(from var(--a,0deg),var(--gold),transparent 25%,var(--teal) 50%,transparent 75%,var(--gold));animation:spin 6s linear infinite}
-.t.prime::after{content:"";position:absolute;inset:0;border-radius:28px;background:var(--petrol);z-index:-1}
-@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
-@keyframes spin{to{--a:360deg}}
-.t .lbl{font-size:13px;color:var(--teal2)}
-.t.prime .lbl{color:var(--gold)}
-.t h3{font-size:34px;margin:6px 0 4px}
-.t.prime h3{color:#fff}
-.t .who2{font-size:14px;color:#5a6b6e}
-.t.prime .who2{color:#9fb3b6}
-.price{margin:26px 0;padding:20px 0;border-block:1px solid rgba(23,40,43,.1)}
-.t.prime .price{border-color:var(--line)}
-.price b{font:300 46px/1 var(--serif);color:var(--ink)}
-.t.prime .price b{color:#fff}
-.price small{display:block;font-size:13px;color:#5a6b6e;margin-top:8px}
-.t.prime .price small{color:#9fb3b6}
-.t ul{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:12px;font-size:15px}
-.t li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
-.t li::before{content:"";width:20px;height:20px;border-radius:50%;margin-top:2px;background:#e3f3f3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23008a8a' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%}
-.t.prime li::before{background-color:rgba(201,154,74,.18);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23e2bd74' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.t .btn{margin-top:auto;justify-content:space-between}
-.t .flag{position:absolute;top:-14px;right:28px;padding:7px 14px;border-radius:999px;font-size:12px;font-weight:600;background:linear-gradient(120deg,#e2bd74,#c99a4a);color:#2a1d08}
-.student{max-width:1020px;margin:22px auto 0;display:flex;gap:14px;align-items:center;padding:18px 22px;border-radius:18px;background:#fff;font-size:15px}
-.student svg{flex:none;width:26px;height:26px;color:var(--teal2)}
-@media(max-width:760px){.tix{grid-template-columns:1fr}.t{padding:26px}}
-
 /* ---------- parceiros ---------- */
 .partners{background:#fff;color:var(--ink);padding:clamp(64px,8vw,96px) 0}
 .partners h2{color:var(--ink)}
@@ -351,18 +275,6 @@ em.hl{font-style:italic;color:var(--teal)}
 .sponsor .act{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .sponsor small{overflow-wrap:anywhere}
 @media(max-width:800px){.sponsor{grid-template-columns:1fr}}
-
-/* ---------- faq ---------- */
-.faq .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px)}
-details{border-bottom:1px solid rgba(23,40,43,.14)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 0;font:400 20px/1.25 var(--serif);color:var(--ink)}
-summary::-webkit-details-marker{display:none}
-summary i{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(23,40,43,.2);transition:transform .4s var(--ease),background .3s}
-summary i::before{content:"+";font:300 22px/1 var(--sans)}
-details[open] summary i{transform:rotate(45deg);background:var(--petrol);color:#fff;border-color:var(--petrol)}
-details .ans{padding:0 50px 24px 0;font-size:15px;color:#4f6164;animation:drop .45s var(--ease)}
-@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
-@media(max-width:860px){.faq .grid{grid-template-columns:1fr}}
 
 /* ---------- final ---------- */
 .final{overflow:hidden;isolation:isolate}
@@ -431,15 +343,11 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
     <a href="#topo" class="logo" aria-label="Início"><img src="assets/img/logo-congresso.webp" alt="IX Congresso de Saúde Funcional Integrativa Lantana"></a>
     <nav id="menu">
       <a href="#congresso">O congresso</a>
-      <a href="#palestrantes">Palestrantes</a>
-      <a href="#programacao">Programação</a>
       <a href="#edicoes">Edições</a>
       <a href="#experiencia">Experiência</a>
       <a href="#local">Local</a>
-      <a href="#ingressos">Ingressos</a>
-      <a href="#faq">Dúvidas</a>
     </nav>
-    <a href="#ingressos" class="btn pulse">Garantir vaga <span class="ar">→</span></a>
+    <a href="#" data-open="lista" class="btn pulse">Garantir vaga <span class="ar">→</span></a>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
   </div>
   <div class="prog" id="prog"></div>
@@ -468,8 +376,8 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
         <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Minascentro · Belo Horizonte</span>
       </div>
       <div class="ctas rv" style="--d:5">
-        <a href="#ingressos" class="btn big pulse auto">Quero garantir minha vaga <span class="ar">→</span></a>
-        <a href="#programacao" class="btn ghost big">Ver programação <span class="ar">→</span></a>
+        <a href="#" data-open="lista" class="btn big pulse auto">Quero garantir minha vaga <span class="ar">→</span></a>
+        <a href="#congresso" class="btn ghost big">Conhecer o congresso <span class="ar">→</span></a>
       </div>
       <p class="urg rv" style="--d:6"><i></i>Vagas limitadas · o 1º lote abre em breve</p>
     </div>
@@ -492,10 +400,9 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
 <!-- ATALHOS -->
 <section class="paths" id="atalhos" aria-label="Atalhos">
   <div class="wrap row">
-    <a class="path rv" href="#ingressos" style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg><b>Quero participar</b><small>Ingressos Essencial e Prime <i>→</i></small></a>
-    <a class="path rv" href="#palestrantes" style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><b>Quem vai palestrar</b><small>Revelações em breve <i>→</i></small></a>
-    <a class="path rv" href="#edicoes" style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><b>Edições anteriores</b><small>Fotos de 2023 a 2026 <i>→</i></small></a>
-    <a class="path rv" href="#marcas" style="--d:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"/></svg><b>Sou uma marca</b><small>Seja expositor e patrocinador <i>→</i></small></a>
+    <a class="path rv" href="#" data-open="lista" style="--d:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg><b>Quero participar</b><small>Entre na lista de espera <i>→</i></small></a>
+        <a class="path rv" href="#edicoes" style="--d:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><b>Edições anteriores</b><small>Fotos de 2023 a 2026 <i>→</i></small></a>
+    <a class="path rv" href="#marcas" style="--d:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"/></svg><b>Sou uma marca</b><small>Seja expositor e patrocinador <i>→</i></small></a>
   </div>
   <div class="ticker" aria-hidden="true"><div class="in" id="tick1"></div></div>
 </section>
@@ -534,46 +441,6 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
   </div>
 </section>
 
-<!-- PALESTRANTES -->
-<section class="spk" id="palestrantes">
-  <div class="wrap">
-    <div class="head">
-      <div class="rv">
-        <div class="kick">Palestrantes</div>
-        <h2>Quem sobe ao palco em 2027</h2>
-        <p class="lead">Especialistas escolhidos pela relevância clínica e pelo impacto real na prática. Os nomes serão revelados aos poucos.</p>
-      </div>
-      <div class="reveal-bar rv" style="--d:2"><span id="revcount">0 de 12 revelados</span><span class="track"><i id="revbar"></i></span></div>
-    </div>
-    <div class="speakers" id="speakers"></div>
-    <div class="notify rv">
-      <p>Quer saber primeiro quem confirmou presença? Entre na lista e receba cada revelação no seu WhatsApp.</p>
-      <button class="btn pulse" data-open="lista">Avise-me das revelações <span class="ar">→</span></button>
-    </div>
-    <p class="note">Os 12 espaços acima são exemplos e serão preenchidos à medida que os palestrantes forem confirmados.</p>
-  </div>
-</section>
-
-<!-- PROGRAMAÇÃO -->
-<section class="light" id="programacao">
-  <div class="wrap">
-    <div class="head">
-      <div class="rv">
-        <div class="kick">Programação</div>
-        <h2>Grade dos dois dias</h2>
-        <p class="lead">A grade completa sai junto com os palestrantes. Escolha o dia para ver a estrutura.</p>
-      </div>
-      <div class="tabs rv" role="tablist" id="tabs">
-        <span class="ind" id="ind"></span>
-        <button role="tab" aria-selected="true" data-day="0" id="tab0">Sexta · 23/07</button>
-        <button role="tab" aria-selected="false" data-day="1" id="tab1">Sábado · 24/07</button>
-      </div>
-    </div>
-    <div class="tl" id="tl" role="tabpanel"></div>
-    <div class="ctas rv" style="margin-top:36px"><a href="#ingressos" class="btn dark">Garantir minha vaga nos dois dias <span class="ar">→</span></a></div>
-  </div>
-</section>
-
 <!-- EDIÇÕES ANTERIORES -->
 <section class="eds" id="edicoes">
   <div class="roman" id="roman" aria-hidden="true">VIII</div>
@@ -591,7 +458,7 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
         <h3 id="ed-t"></h3>
         <p id="ed-p"></p>
         <span class="tagl" id="ed-l"></span>
-        <div class="ctas" style="margin-top:28px"><a href="#ingressos" class="btn pulse">Quero estar na 9ª edição <span class="ar">→</span></a></div>
+        <div class="ctas" style="margin-top:28px"><a href="#" data-open="lista" class="btn pulse">Quero estar na 9ª edição <span class="ar">→</span></a></div>
       </div>
       <div class="ph6" id="ph6"></div>
     </div>
@@ -654,53 +521,6 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
 
 <div class="ticker gold" aria-hidden="true"><div class="in" id="tick2"></div></div>
 
-<!-- INGRESSOS -->
-<section class="light" id="ingressos">
-  <div class="wrap">
-    <div class="head" style="justify-content:center;text-align:center">
-      <div class="rv">
-        <div class="kick" style="justify-content:center">Ingressos</div>
-        <h2>Escolha a sua experiência</h2>
-        <p class="lead" style="margin-inline:auto">Ingresso único para os dois dias. As vagas são limitadas e o primeiro lote abre em breve.</p>
-      </div>
-    </div>
-    <div class="tix">
-      <article class="t rv" style="--d:0">
-        <span class="lbl">Experiência</span>
-        <h3>Lantana Essencial</h3>
-        <p class="who2">Para quem busca atualização e conexão com o mercado.</p>
-        <div class="price"><b id="p-ess">Em breve</b><small id="p-ess-s">Valor do 1º lote será divulgado na abertura</small></div>
-        <ul>
-          <li>2 dias completos de conteúdo científico</li>
-          <li>Feira de negócios com mais de 25 marcas</li>
-          <li>Coffee break funcional, sem glúten, açúcar e lactose</li>
-          <li>Bag do congressista</li>
-          <li>Certificado digital</li>
-        </ul>
-        <a class="btn dark" data-buy="essencial" href="#">Quero o Essencial <span class="ar">→</span></a>
-      </article>
-      <article class="t prime rv" style="--d:1">
-        <span class="flag">Mais completo</span>
-        <span class="lbl">Experiência</span>
-        <h3>Lantana Prime</h3>
-        <p class="who2">Para aproveitar o máximo, com conforto e prioridade.</p>
-        <div class="price"><b id="p-pri">Em breve</b><small id="p-pri-s">Valor do 1º lote será divulgado na abertura</small></div>
-        <ul>
-          <li>Tudo do Essencial</li>
-          <li>Credenciamento e entrada prioritária</li>
-          <li>Assento reservado próximo ao palco</li>
-          <li>Acesso ao Lounge Prime e coffee exclusivo</li>
-          <li>Brinde especial na sacola Prime</li>
-          <li>Gravações das palestras por 90 dias</li>
-          <li>E-book com resumo das palestras</li>
-        </ul>
-        <a class="btn gold" data-buy="prime" href="#">Quero o Prime <span class="ar">→</span></a>
-      </article>
-    </div>
-    <div class="student rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><span>Estudante de graduação tem 50% de desconto no ingresso Essencial, com comprovação de matrícula no dia do evento.</span></div>
-  </div>
-</section>
-
 <!-- MARCAS -->
 <section class="partners" id="marcas">
   <div class="wrap">
@@ -725,26 +545,13 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="light faq" id="faq">
-  <div class="wrap grid">
-    <div class="rv">
-      <div class="kick">Dúvidas frequentes</div>
-      <h2>Perguntas frequentes</h2>
-      <p class="lead">Não encontrou o que procurava? Nossa equipe responde pelo WhatsApp.</p>
-      <div class="ctas" style="margin-top:28px"><a class="btn dark" id="faq-wa" href="#" target="_blank" rel="noopener">Falar com a equipe <span class="ar">→</span></a></div>
-    </div>
-    <div class="rv" style="--d:2" id="faqlist"></div>
-  </div>
-</section>
-
 <!-- FINAL -->
 <section class="final">
   <div class="wrap grid">
     <div>
       <h2 class="split">Dois dias podem mudar a forma como você conduz seus pacientes.</h2>
       <p class="lead rv">23 e 24 de julho de 2027 · Minascentro, Belo Horizonte</p>
-      <div class="ctas rv"><a href="#ingressos" class="btn big pulse auto" id="final-cta">Garantir minha vaga <span class="ar">→</span></a><button class="btn ghost big" data-open="lista">Entrar na lista de espera <span class="ar">→</span></button></div>
+      <div class="ctas rv"><a href="#" data-open="lista" class="btn big pulse auto" id="final-cta">Garantir minha vaga <span class="ar">→</span></a><a class="btn ghost big" id="faq-wa" href="#" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp <span class="ar">→</span></a></div>
       <p class="urg rv"><i></i>Vagas limitadas · o 1º lote abre em breve</p>
     </div>
   </div>
@@ -766,13 +573,13 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
 
 <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><span>Dúvidas? Fale com a gente</span><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></svg></i></a>
 
-<div class="dock" id="dock"><a href="#ingressos" class="btn">Garantir vaga</a><a href="#programacao" class="btn ghost">Programação</a></div>
+<div class="dock" id="dock"><a href="#" data-open="lista" class="btn">Garantir vaga</a><a href="#edicoes" class="btn ghost">Edições</a></div>
 
 <div class="modal" id="m-lista" role="dialog" aria-modal="true" aria-labelledby="ml-t">
   <div class="box">
     <button class="x" data-close aria-label="Fechar">×</button>
     <h3 id="ml-t">Lista de espera</h3>
-    <p style="margin-top:10px">Receba primeiro a abertura do 1º lote e cada palestrante revelado. Ao enviar, abrimos o WhatsApp da equipe com a sua mensagem pronta.</p>
+    <p style="margin-top:10px">Receba primeiro a abertura do 1º lote e as novidades do congresso. Ao enviar, abrimos o WhatsApp da equipe com a sua mensagem pronta.</p>
     <form id="f-lista">
       <label>Nome<input id="fl-nome" name="nome" required autocomplete="name"></label>
       <label>Profissão
@@ -784,15 +591,6 @@ footer .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
       <button class="btn pulse" type="submit">Entrar na lista pelo WhatsApp <span class="ar">→</span></button>
       <small>Se o WhatsApp não abrir, fale com a gente pelo marketing2@farmacialantana.com.br.</small>
     </form>
-  </div>
-</div>
-
-<div class="modal" id="m-bio" role="dialog" aria-modal="true" aria-labelledby="mb-t">
-  <div class="box">
-    <button class="x" data-close aria-label="Fechar">×</button>
-    <h3 id="mb-t"></h3>
-    <p id="mb-a" style="color:var(--teal2);margin-top:6px"></p>
-    <p id="mb-b" style="margin-top:16px"></p>
   </div>
 </div>
 
@@ -810,30 +608,10 @@ const CONFIG = {
   inicio: '2027-07-23T08:00:00-03:00',              // abertura (contagem regressiva)
   whatsappSuporte: '5531998392004',                 // congressistas
   whatsappPatrocinio: '5531994590052',              // marcas / patrocínio
-  linkIngresso: { essencial: '', prime: '' },       // link da Sympla/checkout; vazio = abre lista de espera
-  preco: { essencial: '', prime: '' },              // ex.: 'R$ 697' ; vazio = "Em breve"
-  precoObs: { essencial: '', prime: '' },           // ex.: 'à vista · parcelamento disponível'
   endereco: 'Minascentro, Av. Augusto de Lima, 785 - Centro, Belo Horizonte - MG',
   depoimentos: ['F96vTMAK2Rc','1WSC2fhJTEY','vPb7J5TWdGw','HQm0wNU0PeA'],
   faixa: ['IX Congresso Lantana','23 e 24 de julho de 2027','Minascentro · BH','Garanta sua vaga'],
 };
-
-/* 12 palestrantes · preencha quando confirmar. Com 'nome' vazio, o card aparece como "a revelar".
-   foto: ex.: 'assets/img/palestrantes/nome.webp' */
-const PALESTRANTES = Array.from({length:12}, () => ({ nome:'', area:'', tema:'', foto:'', bio:'' }));
-
-/* Programação · troque quando a grade sair (tipo: 'palestra' | 'pausa') */
-const BASE = d => [
-  {h:'Manhã', t:'Credenciamento Geral e Prime', tipo:'pausa'},
-  {h:'Manhã', t:'', tipo:'palestra'},
-  {h:'Intervalo', t:'Coffee break e visita à feira de negócios', tipo:'pausa'},
-  {h:'Manhã', t:'', tipo:'palestra'},
-  {h:'Almoço', t:'Pausa para almoço', tipo:'pausa'},
-  {h:'Tarde', t:'', tipo:'palestra'},
-  {h:'Tarde', t:'', tipo:'palestra'},
-  {h:'Noite', t:d, tipo:'pausa'},
-];
-const PROGRAMACAO = [ {itens:BASE('Encerramento do dia')}, {itens:BASE('Encerramento geral')} ];
 
 /* Edições anteriores · fotos em assets/img/edicoes */
 const EDICOES = [
@@ -859,53 +637,8 @@ const sup = wa(CONFIG.whatsappSuporte, 'Olá! Tenho uma dúvida sobre o IX Congr
 $('#sponsor-wa').href = wa(CONFIG.whatsappPatrocinio, 'Olá! Tenho interesse em patrocinar o IX Congresso Lantana 2027 e gostaria de receber a proposta comercial.');
 
 /* faixas corridas */
-const tk = CONFIG.faixa.map(t => `<a href="#ingressos">${esc(t)}</a>`).join('');
+const tk = CONFIG.faixa.map(t => `<a href="#" data-open="lista">${esc(t)}</a>`).join('');
 $('#tick1').innerHTML = $('#tick2').innerHTML = tk + tk + tk + tk;
-
-/* preços e compra */
-for (const k of ['essencial','prime']) {
-  const id = k === 'essencial' ? 'ess' : 'pri';
-  if (CONFIG.preco[k]) { $('#p-'+id).textContent = CONFIG.preco[k]; $('#p-'+id+'-s').textContent = CONFIG.precoObs[k] || ''; }
-  const b = $(`[data-buy="${k}"]`);
-  if (CONFIG.linkIngresso[k]) { b.href = CONFIG.linkIngresso[k]; b.target = '_blank'; b.rel = 'noopener'; }
-  else b.addEventListener('click', e => { e.preventDefault(); $('#fl-int').value = k === 'prime' ? 'Lantana Prime' : 'Lantana Essencial'; openM('lista'); });
-}
-
-/* palestrantes */
-const sil = `<svg class="sil" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="100" cy="78" r="36"/><path d="M30 200c4-46 34-70 70-70s66 24 70 70"/><path d="M64 78c10-30 62-30 72 0" stroke-dasharray="3 5"/></svg>`;
-const revealed = PALESTRANTES.filter(p => p.nome).length;
-$('#speakers').innerHTML = PALESTRANTES.map((p, i) => p.nome ? `
-  <article class="card rv" style="--d:${i%4}">
-    <div class="ph">${p.foto ? `<img src="${esc(p.foto)}" alt="${esc(p.nome)}" loading="lazy">` : sil}</div>
-    <div class="tx"><b>${esc(p.nome)}</b><span>${esc(p.area)}</span><em>${esc(p.tema)}</em>
-    ${p.bio ? `<button class="more" data-bio="${i}">Ver currículo →</button>` : ''}</div>
-  </article>` : `
-  <article class="card rv" style="--d:${i%4}">
-    <div class="ph">${sil}<span class="scan"></span><span class="q">Em breve</span></div>
-    <div class="tx"><b>Palestrante a revelar</b><span class="sk" style="width:80%"></span><span class="sk" style="width:55%"></span></div>
-  </article>`).join('');
-$('#revcount').textContent = `${revealed} de ${PALESTRANTES.length} revelados`;
-$$('[data-bio]').forEach(b => b.addEventListener('click', () => {
-  const p = PALESTRANTES[b.dataset.bio];
-  $('#mb-t').textContent = p.nome; $('#mb-a').textContent = p.area; $('#mb-b').textContent = p.bio; openM('bio');
-}));
-
-/* programação */
-const tl = $('#tl');
-const drawDay = d => {
-  tl.innerHTML = PROGRAMACAO[d].itens.map((it, i) => `
-    <div class="slot ${it.tipo === 'pausa' ? 'brk' : ''}">
-      <time>${esc(it.h)}</time>
-      <div>${it.tipo === 'pausa' ? `<b>${esc(it.t)}</b>` : it.t ? `<b>${esc(it.t)}</b>${it.nome ? `<p>${esc(it.nome)}</p>` : ''}` : `<b>Palestra a confirmar</b><span class="sk"></span>`}</div>
-      <span class="tag">${it.tipo === 'pausa' ? 'Pausa' : 'Palestra'}</span>
-    </div>`).join('');
-  if (!reduce) [...tl.children].forEach((c, i) => c.animate([{opacity:0, transform:'translateY(14px)'},{opacity:1, transform:'none'}], {duration:500, delay:i*50, fill:'backwards', easing:'cubic-bezier(.2,.8,.2,1)'}));
-  $$('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.day == d));
-  const on = $(`#tab${d}`), ind = $('#ind');
-  ind.style.left = on.offsetLeft + 'px'; ind.style.width = on.offsetWidth + 'px';
-};
-$$('#tabs button').forEach(b => b.addEventListener('click', () => drawDay(+b.dataset.day)));
-$('#tabs').addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const d = $('#tab1').getAttribute('aria-selected') === 'true' ? 0 : 1; drawDay(d); $('#tab'+d).focus(); } });
 
 /* edições anteriores */
 const yrs = $('#years');
@@ -941,26 +674,11 @@ document.addEventListener('click', e => {
 const logos = Array.from({length:17}, (_, i) => `<img src="assets/img/parceiros/p${String(i+1).padStart(2,'0')}.webp" alt="Marca parceira" loading="lazy">`).join('');
 $('#marq').innerHTML = logos + logos;
 
-/* faq */
-const FAQ = [
-  ['Vou receber certificado?','Sim. O certificado digital chega no e-mail usado na compra, até 15 dias após o evento. Basta fazer o check-in no congresso.'],
-  ['Preciso comprar ingresso para cada dia?','Não. O ingresso é único e dá acesso completo aos dois dias de congresso.'],
-  ['Posso participar de apenas um dia?','O ingresso foi pensado para a experiência completa, por isso dá acesso aos dois dias de conteúdo.'],
-  ['O ingresso é pessoal?','Sim. Ele é nominal e validado com documento oficial com foto no credenciamento.'],
-  ['O que muda no ingresso Prime?','Além de tudo do Essencial: entrada prioritária, assento reservado perto do palco, Lounge Prime, coffee exclusivo, brinde na sacola Prime, gravações por 90 dias e e-book com o resumo das palestras.'],
-  ['Sou estudante, tenho desconto?','Sim. Estudantes de graduação têm 50% de desconto no ingresso Essencial. Leve carteirinha estudantil ou comprovante de matrícula atualizado e documento com foto: a validação é feita no dia do evento.'],
-  ['Posso cancelar minha inscrição?','Sim. O reembolso pode ser pedido em até 7 dias após a compra, conforme o Código de Defesa do Consumidor, pelo titular, no e-mail marketing2@farmacialantana.com.br, com nome completo e CPF.'],
-  ['O que levar no dia?','Documento com foto e o comprovante de inscrição.'],
-  ['Onde fica o Minascentro?','Av. Augusto de Lima, 785, Centro de Belo Horizonte, perto de hotéis, restaurantes e serviços. Use os botões de rota na seção Local.'],
-];
-$('#faqlist').innerHTML = FAQ.map(([q, a]) => `<details><summary>${esc(q)}<i></i></summary><div class="ans">${esc(a)}</div></details>`).join('');
-$$('#faqlist details').forEach(d => d.addEventListener('toggle', () => { if (d.open) $$('#faqlist details').forEach(o => o !== d && (o.open = false)); }));
-
 /* modais */
 let lastFocus;
 function openM(n) { lastFocus = document.activeElement; const m = $('#m-'+n); m.classList.add('open'); setTimeout(() => m.querySelector('input,button')?.focus(), 60); document.body.style.overflow = 'hidden'; }
 function closeM() { $$('.modal.open').forEach(m => m.classList.remove('open')); document.body.style.overflow = ''; lastFocus?.focus?.(); }
-$$('[data-open]').forEach(b => b.addEventListener('click', () => openM(b.dataset.open)));
+$$('[data-open]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); openM(b.dataset.open); }));
 $$('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-close]')) closeM(); }));
 addEventListener('keydown', e => { if (e.key === 'Escape') closeM(); });
 $('#f-lista').addEventListener('submit', e => {
@@ -1030,7 +748,6 @@ $('#final-cta').addEventListener('click', e => confetti(e.clientX, e.clientY));
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
   e.target.classList.add('in'); io.unobserve(e.target);
-  if (e.target.classList.contains('reveal-bar')) $('#revbar').style.width = Math.max(4, revealed / PALESTRANTES.length * 100) + '%';
 }), {threshold: .15, rootMargin: '0px 0px -6% 0px'});
 $$('.rv,.split').forEach(el => io.observe(el));
 const edObs = new IntersectionObserver(es => es.forEach(e => edVisible = e.isIntersecting), {threshold: .3});
@@ -1108,8 +825,6 @@ const draw = t => {
 };
 requestAnimationFrame(draw);
 
-addEventListener('load', () => drawDay(0));
-drawDay(0);
 }
 </script>
 </body>
